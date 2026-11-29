@@ -1,27 +1,41 @@
 [
   {
-    "id": "2026-11-29----",
+    "id": "2026-11-29-qbitaicom-",
     "date": "2026-11-29",
-    "title": "宇树机器人杀进美国达人秀总决赛",
+    "title": "机器人也有“三折叠”了！明年量产进家庭",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "宇树机器人杀进美国达人秀总决赛",
-    "source": "微博 ‧ 热搜榜",
-    "source_url": "https://s.weibo.com/weibo?q=%E5%AE%87%E6%A0%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%80%E8%BF%9B%E7%BE%8E%E5%9B%BD%E8%BE%BE%E4%BA%BA%E7%A7%80%E6%80%BB%E5%86%B3%E8%B5%9B",
+    "summary": "机器人也有“三折叠”了！明年量产进家庭",
+    "source": "qbitai.com",
+    "source_url": "https://www.qbitai.com/2026/11/513654.html",
     "tags": [],
-    "impact": "25万"
+    "impact": ""
   },
   {
-    "id": "2026-11-29-blogcsdnnet--45",
+    "id": "2026-11-29-m21jingjicom--",
     "date": "2026-11-29",
-    "title": "华为：用卷积让多智能体并行自我进化 4.5万",
+    "title": "峰会将至，特斯拉机器人计划现场演示，关注产业链机会 投资",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "峰会将至，特斯拉机器人计划现场演示，关注产业链机会 投资",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261129/herald/490c7093365c21f1f7621599bf0ea9be.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-11-29-blogcsdnnet--41",
+    "date": "2026-11-29",
+    "title": "华为：用卷积让多智能体并行自我进化 4.1万",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "华为：用卷积让多智能体并行自我进化 4.5万",
+    "summary": "华为：用卷积让多智能体并行自我进化 4.1万",
     "source": "blog.csdn.net",
     "source_url": "https://blog.csdn.net/weixin_46739757/article/details/171373898",
     "tags": [],
