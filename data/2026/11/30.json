@@ -1,48 +1,104 @@
 [
   {
-    "id": "2026-11-30-fengcom--ai--3611",
+    "id": "2026-11-30-httpstophubtodaynkqndgxell9-",
     "date": "2026-11-30",
-    "title": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 3611",
+    "title": "机器人万亿大市场要来了",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "机器人万亿大市场要来了",
+    "source": "https://tophub.today/n/KqndgxeLl9",
+    "source_url": "https://s.weibo.com/weibo?q=%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%87%E4%BA%BF%E5%A4%A7%E5%B8%82%E5%9C%BA%E8%A6%81%E6%9D%A5%E4%BA%86",
+    "tags": [],
+    "impact": "50. 机器人万亿大市场要来了 12万 "
+  },
+  {
+    "id": "2026-11-30-tophubctech--ai-",
+    "date": "2026-11-30",
+    "title": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 3611",
-    "source": "feng.com",
+    "summary": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体",
+    "source": "Tophub/c/tech",
     "source_url": "https://www.feng.com/post/13962064",
     "tags": [],
-    "impact": ""
+    "impact": "3673"
   },
   {
-    "id": "2026-11-30-36krcom-",
+    "id": "2026-11-30-tophubcai-2030",
     "date": "2026-11-30",
-    "title": "扎根国家网安基地，帕西尼武汉具身超级数据工厂打造具身智能数据生产新支点",
+    "title": "护理机器人首次独立把「老人」抱上轮椅，2030年还能换尿布，赛博养老有着落了？",
     "category": [
-      "humanoid"
+      "robotics"
     ],
     "region": "Global",
-    "summary": "扎根国家网安基地，帕西尼武汉具身超级数据工厂打造具身智能数据生产新支点",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4087845245581955",
+    "summary": "护理机器人首次独立把「老人」抱上轮椅，2030年还能换尿布，赛博养老有着落了？",
+    "source": "Tophub/c/ai",
+    "source_url": "https://www.36kr.com/p/4091585754397057",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-11-30-36krcom-vc",
+    "id": "2026-11-30-tophubcai--ai-",
     "date": "2026-11-30",
-    "title": "具身智能还在等突破，VC已经换赛道了",
+    "title": "出生人口十年腰斩，幼儿园客户怎么开拓？合规品类与 AI 语音机器人的落地实践总结",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "出生人口十年腰斩，幼儿园客户怎么开拓？合规品类与 AI 语音机器人的落地实践总结",
+    "source": "Tophub/c/ai",
+    "source_url": "https://blog.csdn.net/weixin_38352053/article/details/171609763",
+    "tags": [],
+    "impact": "2.5万"
+  },
+  {
+    "id": "2026-11-30-tophubcai-",
+    "date": "2026-11-30",
+    "title": "具身智能的下一场产业革命",
     "category": [
       "humanoid"
     ],
     "region": "Global",
-    "summary": "具身智能还在等突破，VC已经换赛道了",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4087875673356934",
+    "summary": "具身智能的下一场产业革命",
+    "source": "Tophub/c/ai",
+    "source_url": "https://www.36kr.com/p/4091639293934214",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-11-30-36krcom-36--",
+    "id": "2026-11-30-tophubctech-minimax---2000--90",
+    "date": "2026-11-30",
+    "title": "MiniMax 披露内部模型评估： 调度 2000 个智能体，软件逆向还原率超 90%",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "MiniMax 披露内部模型评估： 调度 2000 个智能体，软件逆向还原率超 90%",
+    "source": "Tophub/c/tech",
+    "source_url": "https://readhub.cn/topic/8yTAzRDxPe7",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-11-30-tophubcai-320",
+    "date": "2026-11-30",
+    "title": "3年20倍，自动驾驶卡车开始收「复利」",
+    "category": [
+      "autonomous-driving"
+    ],
+    "region": "Global",
+    "summary": "3年20倍，自动驾驶卡车开始收「复利」",
+    "source": "Tophub/c/ai",
+    "source_url": "https://www.qbitai.com/2026/11/513789.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-11-30-tophubctech-36--",
     "date": "2026-11-30",
     "title": "36氪首发 | 大疆前高管押注个人出行机器人，累计融资近亿美元",
     "category": [
@@ -51,38 +107,23 @@
     ],
     "region": "Global",
     "summary": "36氪首发 | 大疆前高管押注个人出行机器人，累计融资近亿美元",
-    "source": "36kr.com",
+    "source": "Tophub/c/tech",
     "source_url": "https://36kr.com/p/3926003098843272?f=rss",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-11-30-36krcom-13",
-    "date": "2026-11-30",
-    "title": "13家人形机器人企业上市最新进展",
-    "category": [
-      "humanoid",
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "13家人形机器人企业上市最新进展",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4087750298244745",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-11-29-readhubcn-",
+    "id": "2026-11-29-tophubctech-cs-16-autocad-dust-2",
     "date": "2026-11-29",
-    "title": "合肥优艾智合机器人股份有限公司通过港交所上市聆讯",
+    "title": "开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "合肥优艾智合机器人股份有限公司通过港交所上市聆讯",
-    "source": "readhub.cn",
-    "source_url": "https://readhub.cn/topic/8yS69RYRZQq",
+    "summary": "开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战",
+    "source": "Tophub/c/tech",
+    "source_url": "https://m.ithome.com/html/1034205.htm",
     "tags": [],
-    "impact": ""
+    "impact": "73评"
   }
 ]
