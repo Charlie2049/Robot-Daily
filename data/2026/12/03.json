@@ -1,20 +1,5 @@
 [
   {
-    "id": "2026-12-03-36krcom-ai",
-    "date": "2026-12-03",
-    "title": "用心理学解释，为什么我们认为AI和人形机器人有关",
-    "category": [
-      "humanoid",
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "用心理学解释，为什么我们认为AI和人形机器人有关",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4094976059949824",
-    "tags": [],
-    "impact": ""
-  },
-  {
     "id": "2026-12-03-36krcom-ipo",
     "date": "2026-12-03",
     "title": "智元机器人两个月估值涨百亿，港股IPO仍无下文",
@@ -25,6 +10,48 @@
     "summary": "智元机器人两个月估值涨百亿，港股IPO仍无下文",
     "source": "36kr.com",
     "source_url": "https://www.36kr.com/p/4095006092657413",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-03-36krcom-og",
+    "date": "2026-12-03",
+    "title": "对话凯乐士谷春光：和具身智能创业公司聊完后，一家仓储物流OG有了新方案",
+    "category": [
+      "humanoid"
+    ],
+    "region": "Global",
+    "summary": "对话凯乐士谷春光：和具身智能创业公司聊完后，一家仓储物流OG有了新方案",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4094716021981955",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-03-36krcom-15",
+    "date": "2026-12-03",
+    "title": "一年暴增15倍，机器人加强数据采集，只为给自己谋一个成熟大脑",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "一年暴增15倍，机器人加强数据采集，只为给自己谋一个成熟大脑",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4095846204610434",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-02-geekparknet-",
+    "date": "2026-12-02",
+    "title": "机器人开始求签了，年轻人还想让它干点什么？",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "机器人开始求签了，年轻人还想让它干点什么？",
+    "source": "geekpark.net",
+    "source_url": "http://www.geekpark.net/news/374784",
     "tags": [],
     "impact": ""
   },
@@ -41,6 +68,34 @@
     "source_url": "https://ai-bot.cn/parallelvariable/",
     "tags": [],
     "impact": ""
+  },
+  {
+    "id": "2026-12-02-qbitaicom-aifsd4",
+    "date": "2026-12-02",
+    "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+    "category": [
+      "autonomous-driving"
+    ],
+    "region": "Global",
+    "summary": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+    "source": "qbitai.com",
+    "source_url": "https://www.qbitai.com/2026/12/514522.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-02-the-robot-report-safeworld-collaborates-with-nvidia-to-furth",
+    "date": "2026-12-02",
+    "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "With its safety testing workflow and benchmarks, SafeWorld hopes to create better safety policies for the new wave of agentic robots. The post SafeWorld collaborates with NVIDIA to further safety testing for robotics appeared first on The Robot Report .",
+    "source": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+    "tags": [],
+    "impact": "Wed, 02 Dec 2026 22:37:42 +0000"
   },
   {
     "id": "2026-12-02-cnbc-technology-china-restricts-exports-of-humanoid-robots--",
