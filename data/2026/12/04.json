@@ -1,16 +1,86 @@
 [
   {
-    "id": "2026-12-04-fengcom--ai--4712",
+    "id": "2026-12-04-36krcom-",
     "date": "2026-12-04",
-    "title": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 4712",
+    "title": "阿里字节小米，开始抢机器人饭碗？",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "阿里字节小米，开始抢机器人饭碗？",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4096397341967364",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-04--600",
+    "date": "2026-12-04",
+    "title": "智元机器人最新估值超600亿",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "智元机器人最新估值超600亿",
+    "source": "更多作品推荐",
+    "source_url": "https://s.weibo.com/weibo?q=%E6%99%BA%E5%85%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9C%80%E6%96%B0%E4%BC%B0%E5%80%BC%E8%B6%85600%E4%BA%BF",
+    "tags": [],
+    "impact": "3万"
+  },
+  {
+    "id": "2026-12-04-fengcom--ai--4758",
+    "date": "2026-12-04",
+    "title": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 4758",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 4712",
+    "summary": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 4758",
     "source": "feng.com",
     "source_url": "https://www.feng.com/post/13962064",
     "tags": [],
     "impact": ""
+  },
+  {
+    "id": "2026-12-04-36krcom-",
+    "date": "2026-12-04",
+    "title": "具身智能最大谎言被拆穿",
+    "category": [
+      "humanoid"
+    ],
+    "region": "Global",
+    "summary": "具身智能最大谎言被拆穿",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4096318115775235",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-03-ai-botcn--ai---",
+    "date": "2026-12-03",
+    "title": "豆包工作 AI 同事 – 豆包工作推出的团队智能体",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "豆包工作 AI 同事 – 豆包工作推出的团队智能体",
+    "source": "ai-bot.cn",
+    "source_url": "https://ai-bot.cn/coworker-doubao/",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-03-cnbc-technology-robot-startup-foundation-ceo-fires-co-founde",
+    "date": "2026-12-03",
+    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+    "source": "CNBC Technology",
+    "source_url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+    "tags": [],
+    "impact": "Thu, 03 Dec 2026 21:45:58 GMT"
   }
 ]
