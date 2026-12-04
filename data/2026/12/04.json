@@ -2,40 +2,84 @@
   {
     "id": "2026-12-04-36krcom-",
     "date": "2026-12-04",
-    "title": "阿里字节小米，开始抢机器人饭碗？",
+    "title": "逐际动力张巍：今天市面上的人形，都不是未来规模化应用的机器人",
     "category": [
+      "humanoid",
       "robotics"
     ],
     "region": "Global",
-    "summary": "阿里字节小米，开始抢机器人饭碗？",
+    "summary": "逐际动力张巍：今天市面上的人形，都不是未来规模化应用的机器人",
     "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4096397341967364",
+    "source_url": "https://www.36kr.com/p/4097703517422600",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-04--600",
+    "id": "2026-12-04-qbitaicom-7495apexio-10",
     "date": "2026-12-04",
-    "title": "智元机器人最新估值超600亿",
+    "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+    "category": [
+      "humanoid"
+    ],
+    "region": "Global",
+    "summary": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+    "source": "qbitai.com",
+    "source_url": "https://www.qbitai.com/2026/12/514888.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-04-qbitaicom-robocurvepoke-aurora",
+    "date": "2026-12-04",
+    "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+    "source": "qbitai.com",
+    "source_url": "https://www.qbitai.com/2026/12/514914.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-04-the-verge--spacex-",
+    "date": "2026-12-04",
+    "title": "特斯拉股东对埃隆·马斯克和他的机器人大加赞扬，并避免与 SpaceX 进行合并谈判",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "智元机器人最新估值超600亿",
-    "source": "更多作品推荐",
-    "source_url": "https://s.weibo.com/weibo?q=%E6%99%BA%E5%85%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9C%80%E6%96%B0%E4%BC%B0%E5%80%BC%E8%B6%85600%E4%BA%BF",
+    "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said […]（原题：Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks）",
+    "source": "The Verge",
+    "source_url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
     "tags": [],
-    "impact": "3万"
+    "impact": "2026-12-03T19:06:25-05:00"
   },
   {
-    "id": "2026-12-04-fengcom--ai--4758",
+    "id": "2026-12-04-cnbc-technology--foundation--460--mike-leblanc",
     "date": "2026-12-04",
-    "title": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 4758",
+    "title": "机器人初创公司 Foundation 首席执行官在 460 万美元贷款纠纷后解雇了联合创始人 Mike LeBlanc",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.（原题：Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan）",
+    "source": "CNBC Technology",
+    "source_url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+    "tags": [],
+    "impact": "Fri, 04 Dec 2026 02:13:48 GMT"
+  },
+  {
+    "id": "2026-12-04-fengcom--ai--4889",
+    "date": "2026-12-04",
+    "title": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 4889",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 4758",
+    "summary": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 4889",
     "source": "feng.com",
     "source_url": "https://www.feng.com/post/13962064",
     "tags": [],
@@ -44,14 +88,44 @@
   {
     "id": "2026-12-04-36krcom-",
     "date": "2026-12-04",
-    "title": "具身智能最大谎言被拆穿",
+    "title": "大模型天才，集体转向机器人",
     "category": [
-      "humanoid"
+      "robotics"
     ],
     "region": "Global",
-    "summary": "具身智能最大谎言被拆穿",
+    "summary": "大模型天才，集体转向机器人",
     "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4096318115775235",
+    "source_url": "https://www.36kr.com/p/4096261676811008",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-04-36krcom-550",
+    "date": "2026-12-04",
+    "title": "又一家机器人公司倒下：融资5亿，只卖出50台",
+    "category": [
+      "robotics",
+      "funding"
+    ],
+    "region": "Global",
+    "summary": "又一家机器人公司倒下：融资5亿，只卖出50台",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4097576589050885",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-04-36krcom-36",
+    "date": "2026-12-04",
+    "title": "36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
+    "category": [
+      "humanoid",
+      "funding"
+    ],
+    "region": "Global",
+    "summary": "36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
+    "source": "36kr.com",
+    "source_url": "https://36kr.com/p/4097308810003457?f=rss",
     "tags": [],
     "impact": ""
   },
@@ -70,17 +144,31 @@
     "impact": ""
   },
   {
-    "id": "2026-12-03-cnbc-technology-robot-startup-foundation-ceo-fires-co-founde",
-    "date": "2026-12-03",
-    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "id": "2026-12-02-wallstreetcncom--",
+    "date": "2026-12-02",
+    "title": "特斯拉机器人明年交付，目标年产百万台，马斯克：全球没对手 量子位",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
-    "source": "CNBC Technology",
-    "source_url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+    "summary": "特斯拉机器人明年交付，目标年产百万台，马斯克：全球没对手 量子位",
+    "source": "wallstreetcn.com",
+    "source_url": "https://wallstreetcn.com/articles/3787381",
     "tags": [],
-    "impact": "Thu, 03 Dec 2026 21:45:58 GMT"
+    "impact": ""
+  },
+  {
+    "id": "2026-12-02-wallstreetcncom-303-5",
+    "date": "2026-12-02",
+    "title": "小鹏机器人拟定价超30万元，何小鹏称3-5年利润超汽车业务",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "小鹏机器人拟定价超30万元，何小鹏称3-5年利润超汽车业务",
+    "source": "wallstreetcn.com",
+    "source_url": "https://wallstreetcn.com/articles/3787370",
+    "tags": [],
+    "impact": ""
   }
 ]
