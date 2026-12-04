@@ -1,16 +1,15 @@
 [
   {
-    "id": "2026-12-04-36krcom-",
+    "id": "2026-12-04-m21jingjicom--",
     "date": "2026-12-04",
-    "title": "逐际动力张巍：今天市面上的人形，都不是未来规模化应用的机器人",
+    "title": "马斯克放下了汽车的故事，讲起了机器人、芯片与能源 公司",
     "category": [
-      "humanoid",
       "robotics"
     ],
     "region": "Global",
-    "summary": "逐际动力张巍：今天市面上的人形，都不是未来规模化应用的机器人",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4097703517422600",
+    "summary": "马斯克放下了汽车的故事，讲起了机器人、芯片与能源 公司",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261204/herald/c1afd57d6308e76e8e2946c6a9069e41.html",
     "tags": [],
     "impact": ""
   },
@@ -25,6 +24,20 @@
     "summary": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
     "source": "qbitai.com",
     "source_url": "https://www.qbitai.com/2026/12/514888.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-04-36krcom-agent",
+    "date": "2026-12-04",
+    "title": "联网问答Agent教育行业版本接入启元机器人生态",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "联网问答Agent教育行业版本接入启元机器人生态",
+    "source": "36kr.com",
+    "source_url": "https://36kr.com/newsflashes/4097869805372418?f=rss",
     "tags": [],
     "impact": ""
   },
@@ -44,42 +57,14 @@
     "impact": ""
   },
   {
-    "id": "2026-12-04-the-verge--spacex-",
+    "id": "2026-12-04-fengcom--ai--4925",
     "date": "2026-12-04",
-    "title": "特斯拉股东对埃隆·马斯克和他的机器人大加赞扬，并避免与 SpaceX 进行合并谈判",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said […]（原题：Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks）",
-    "source": "The Verge",
-    "source_url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-    "tags": [],
-    "impact": "2026-12-03T19:06:25-05:00"
-  },
-  {
-    "id": "2026-12-04-cnbc-technology--foundation--460--mike-leblanc",
-    "date": "2026-12-04",
-    "title": "机器人初创公司 Foundation 首席执行官在 460 万美元贷款纠纷后解雇了联合创始人 Mike LeBlanc",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.（原题：Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan）",
-    "source": "CNBC Technology",
-    "source_url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-    "tags": [],
-    "impact": "Fri, 04 Dec 2026 02:13:48 GMT"
-  },
-  {
-    "id": "2026-12-04-fengcom--ai--4889",
-    "date": "2026-12-04",
-    "title": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 4889",
+    "title": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 4925",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 4889",
+    "summary": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 4925",
     "source": "feng.com",
     "source_url": "https://www.feng.com/post/13962064",
     "tags": [],
@@ -88,31 +73,72 @@
   {
     "id": "2026-12-04-36krcom-",
     "date": "2026-12-04",
-    "title": "大模型天才，集体转向机器人",
+    "title": "大模型越强，机器人的“大脑”越不值钱",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "大模型天才，集体转向机器人",
+    "summary": "大模型越强，机器人的“大脑”越不值钱",
     "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4096261676811008",
+    "source_url": "https://www.36kr.com/p/4097835301426822",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-04-36krcom-550",
+    "id": "2026-12-04-36krcom-",
     "date": "2026-12-04",
-    "title": "又一家机器人公司倒下：融资5亿，只卖出50台",
+    "title": "具身智能的下半场拼的是通用性",
     "category": [
-      "robotics",
-      "funding"
+      "humanoid"
     ],
     "region": "Global",
-    "summary": "又一家机器人公司倒下：融资5亿，只卖出50台",
+    "summary": "具身智能的下半场拼的是通用性",
     "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4097576589050885",
+    "source_url": "https://www.36kr.com/p/4097633843107461",
     "tags": [],
     "impact": ""
+  },
+  {
+    "id": "2026-12-04-m21jingjicom--",
+    "date": "2026-12-04",
+    "title": "全球智造升级浪潮下，荭杏科技探索具身智能出海 粤港澳",
+    "category": [
+      "humanoid"
+    ],
+    "region": "Global",
+    "summary": "全球智造升级浪潮下，荭杏科技探索具身智能出海 粤港澳",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261204/herald/21fffb0c0c8db14567a080eb8c90dd09.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-04-the-verge-tesla-shareholders-lavish-praise-on-elon-musk-and-",
+    "date": "2026-12-04",
+    "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said […]",
+    "source": "The Verge",
+    "source_url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+    "tags": [],
+    "impact": "2026-12-03T19:06:25-05:00"
+  },
+  {
+    "id": "2026-12-04-cnbc-technology-robot-startup-foundation-ceo-fires-co-founde",
+    "date": "2026-12-04",
+    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+    "source": "CNBC Technology",
+    "source_url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+    "tags": [],
+    "impact": "Fri, 04 Dec 2026 02:13:48 GMT"
   },
   {
     "id": "2026-12-04-36krcom-36",
@@ -154,20 +180,6 @@
     "summary": "特斯拉机器人明年交付，目标年产百万台，马斯克：全球没对手 量子位",
     "source": "wallstreetcn.com",
     "source_url": "https://wallstreetcn.com/articles/3787381",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-02-wallstreetcncom-303-5",
-    "date": "2026-12-02",
-    "title": "小鹏机器人拟定价超30万元，何小鹏称3-5年利润超汽车业务",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "小鹏机器人拟定价超30万元，何小鹏称3-5年利润超汽车业务",
-    "source": "wallstreetcn.com",
-    "source_url": "https://wallstreetcn.com/articles/3787370",
     "tags": [],
     "impact": ""
   }
