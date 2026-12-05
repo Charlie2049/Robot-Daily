@@ -1,0 +1,100 @@
+[
+  {
+    "id": "2026-12-06-36krcom-",
+    "date": "2026-12-06",
+    "title": "给机器人做鞋垫，成了一门大生意",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "给机器人做鞋垫，成了一门大生意",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4099068768765189",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-06-juejincn-piopencodehermes--openclaw-487",
+    "date": "2026-12-06",
+    "title": "智能体运行框架图解：Pi、OpenCode、Hermes 和 OpenClaw 487",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "智能体运行框架图解：Pi、OpenCode、Hermes 和 OpenClaw 487",
+    "source": "juejin.cn",
+    "source_url": "https://juejin.cn/post/7713899631357706250",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-06-fengcom--ai--5130",
+    "date": "2026-12-06",
+    "title": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 5130",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 5130",
+    "source": "feng.com",
+    "source_url": "https://www.feng.com/post/13962064",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-05-m21jingjicom--",
+    "date": "2026-12-05",
+    "title": "马斯克：能把机器人制造规模做上去的选手基本都在中国 视频",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "马斯克：能把机器人制造规模做上去的选手基本都在中国 视频",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261205/herald/22d133cfd4376fe7694c6f8e3be1e4fd.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-05-qbitaicom-skill",
+    "date": "2026-12-05",
+    "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+    "source": "qbitai.com",
+    "source_url": "https://www.qbitai.com/2026/12/515122.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-05-the-verge-",
+    "date": "2026-12-05",
+    "title": "与奥德赛首席执行官奥利弗·卡梅伦一起训练你的机器人",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]（原题：How to train your robot, with Odyssey CEO Oliver Cameron）",
+    "source": "The Verge",
+    "source_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "tags": [],
+    "impact": "2026-12-05T10:00:00-05:00"
+  },
+  {
+    "id": "2026-12-04-cnbc-technology--foundation--460--mike-leblanc",
+    "date": "2026-12-04",
+    "title": "机器人初创公司 Foundation 首席执行官在 460 万美元贷款纠纷后解雇了联合创始人 Mike LeBlanc",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.（原题：Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan）",
+    "source": "CNBC Technology",
+    "source_url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+    "tags": [],
+    "impact": "Fri, 04 Dec 2026 02:13:48 GMT"
+  }
+]
