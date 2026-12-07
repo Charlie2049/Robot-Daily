@@ -1,29 +1,57 @@
 [
   {
-    "id": "2026-12-07-36krcom-",
+    "id": "2026-12-07-geekparknet--ai--ai",
     "date": "2026-12-07",
-    "title": "机器人总卡在“动手”这一关，仿生设计能破局吗？",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "机器人总卡在“动手”这一关，仿生设计能破局吗？",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4098604342854921",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-07-fengcom--ai--5413",
-    "date": "2026-12-07",
-    "title": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 5413",
+    "title": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 5413",
+    "summary": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
+    "source": "geekpark.net",
+    "source_url": "http://www.geekpark.net/news/374949",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-07-fengcom--ai--5465",
+    "date": "2026-12-07",
+    "title": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 5465",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 5465",
     "source": "feng.com",
     "source_url": "https://www.feng.com/post/13962064",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-07-ai-botcn-mage-vl-cowork--",
+    "date": "2026-12-07",
+    "title": "Mage-VL-Cowork – 微软开源的电脑操作智能体",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "Mage-VL-Cowork – 微软开源的电脑操作智能体",
+    "source": "ai-bot.cn",
+    "source_url": "https://ai-bot.cn/mage-vl-cowork/",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-07-36krcom-deepseekminimaxkimi",
+    "date": "2026-12-07",
+    "title": "DeepSeek、MiniMax、Kimi跑步入局，为何基模厂商全都盯上了机器人？",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "DeepSeek、MiniMax、Kimi跑步入局，为何基模厂商全都盯上了机器人？",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4099276800857734",
     "tags": [],
     "impact": ""
   },
