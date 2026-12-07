@@ -1,0 +1,100 @@
+[
+  {
+    "id": "2026-12-08-36krcom-",
+    "date": "2026-12-08",
+    "title": "通用大模型开始操控机器人，专有模型还有必要吗？",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "通用大模型开始操控机器人，专有模型还有必要吗？",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4101890328123267",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-08-juejincn-piopencodehermes--openclaw-596",
+    "date": "2026-12-08",
+    "title": "智能体运行框架图解：Pi、OpenCode、Hermes 和 OpenClaw 596",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "智能体运行框架图解：Pi、OpenCode、Hermes 和 OpenClaw 596",
+    "source": "juejin.cn",
+    "source_url": "https://juejin.cn/post/7713899631357706250",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-08-36krcom-",
+    "date": "2026-12-08",
+    "title": "具身智能们打算出海去“干活”",
+    "category": [
+      "humanoid"
+    ],
+    "region": "Global",
+    "summary": "具身智能们打算出海去“干活”",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4101846485861641",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-07-the-robot-report-inside-motionals-road-to-driverless-robotax",
+    "date": "2026-12-07",
+    "title": "Inside Motional’s road to driverless robotaxis with Uber",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .",
+    "source": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+    "tags": [],
+    "impact": "Mon, 07 Dec 2026 18:53:47 +0000"
+  },
+  {
+    "id": "2026-12-07-aibasecom-aiai--ai--app-storedeepmind--formal-papers",
+    "date": "2026-12-07",
+    "title": "AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers",
+    "source": "aibase.com",
+    "source_url": "https://www.aibase.com/zh/daily/32743",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-07-mithomecom-ai--ios-141",
+    "date": "2026-12-07",
+    "title": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS 141评",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS 141评",
+    "source": "m.ithome.com",
+    "source_url": "https://m.ithome.com/html/1038084.htm",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-06-yicaicom-ai",
+    "date": "2026-12-06",
+    "title": "养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密",
+    "source": "yicai.com",
+    "source_url": "https://www.yicai.com/news/103469616.html",
+    "tags": [],
+    "impact": ""
+  }
+]
