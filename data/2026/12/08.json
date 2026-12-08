@@ -14,20 +14,6 @@
     "impact": ""
   },
   {
-    "id": "2026-12-08-juejincn-piopencodehermes--openclaw-596",
-    "date": "2026-12-08",
-    "title": "智能体运行框架图解：Pi、OpenCode、Hermes 和 OpenClaw 596",
-    "category": [
-      "general"
-    ],
-    "region": "Global",
-    "summary": "智能体运行框架图解：Pi、OpenCode、Hermes 和 OpenClaw 596",
-    "source": "juejin.cn",
-    "source_url": "https://juejin.cn/post/7713899631357706250",
-    "tags": [],
-    "impact": ""
-  },
-  {
     "id": "2026-12-08-36krcom-",
     "date": "2026-12-08",
     "title": "具身智能们打算出海去“干活”",
@@ -42,18 +28,60 @@
     "impact": ""
   },
   {
-    "id": "2026-12-07-the-robot-report-inside-motionals-road-to-driverless-robotax",
+    "id": "2026-12-08-geekparknet-spacex--openai--5-ai",
+    "date": "2026-12-08",
+    "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
+    "source": "geekpark.net",
+    "source_url": "http://www.geekpark.net/news/375031",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-07-wallstreetcncom-",
     "date": "2026-12-07",
-    "title": "Inside Motional’s road to driverless robotaxis with Uber",
+    "title": "马斯克：十年内机器人会接管一切，未来货币不再是美元",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .",
+    "summary": "马斯克：十年内机器人会接管一切，未来货币不再是美元",
+    "source": "wallstreetcn.com",
+    "source_url": "https://wallstreetcn.com/charts/41960313",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-07-the-robot-report-motional--uber-",
+    "date": "2026-12-07",
+    "title": "Motional 与 Uber 合作打造无人驾驶机器人出租车之路",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .（原题：Inside Motional’s road to driverless robotaxis with Uber）",
     "source": "The Robot Report",
     "source_url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
     "tags": [],
     "impact": "Mon, 07 Dec 2026 18:53:47 +0000"
+  },
+  {
+    "id": "2026-12-07-the-robot-report-amd--robotecai",
+    "date": "2026-12-07",
+    "title": "AMD 收购机器人仿真开发商 Robotec.ai",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. The post AMD acquires robotics simulation developer Robotec.ai appeared first on The Robot Report .（原题：AMD acquires robotics simulation developer Robotec.ai）",
+    "source": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+    "tags": [],
+    "impact": "Mon, 07 Dec 2026 22:08:42 +0000"
   },
   {
     "id": "2026-12-07-aibasecom-aiai--ai--app-storedeepmind--formal-papers",
@@ -70,14 +98,14 @@
     "impact": ""
   },
   {
-    "id": "2026-12-07-mithomecom-ai--ios-141",
+    "id": "2026-12-07-mithomecom-ai--ios-176",
     "date": "2026-12-07",
-    "title": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS 141评",
+    "title": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS 176评",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS 141评",
+    "summary": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS 176评",
     "source": "m.ithome.com",
     "source_url": "https://m.ithome.com/html/1038084.htm",
     "tags": [],
