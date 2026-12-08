@@ -14,6 +14,36 @@
     "impact": ""
   },
   {
+    "id": "2026-12-08-blogcsdnnet--ai--ai-26",
+    "date": "2026-12-08",
+    "title": "用高级 AI 训练低阶 AI：一套让弱模型稳定干活的智能体开发方法论 2.6万",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "用高级 AI 训练低阶 AI：一套让弱模型稳定干活的智能体开发方法论 2.6万",
+    "source": "blog.csdn.net",
+    "source_url": "https://blog.csdn.net/weixin_47268244/article/details/171968295",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-08-blogcsdnnet-------ai-274--20272032-32",
+    "date": "2026-12-08",
+    "title": "机器人 · 自动驾驶 · 具身智能 · AI 下一代专题合集（274 个专题的 2027–2032 前瞻）3.2万",
+    "category": [
+      "humanoid",
+      "robotics",
+      "autonomous-driving"
+    ],
+    "region": "Global",
+    "summary": "机器人 · 自动驾驶 · 具身智能 · AI 下一代专题合集（274 个专题的 2027–2032 前瞻）3.2万",
+    "source": "blog.csdn.net",
+    "source_url": "https://blog.csdn.net/jzwspace/article/details/171926473",
+    "tags": [],
+    "impact": ""
+  },
+  {
     "id": "2026-12-08-36krcom-",
     "date": "2026-12-08",
     "title": "具身智能们打算出海去“干活”",
@@ -42,42 +72,28 @@
     "impact": ""
   },
   {
-    "id": "2026-12-07-wallstreetcncom-",
+    "id": "2026-12-07-the-robot-report-inside-motionals-road-to-driverless-robotax",
     "date": "2026-12-07",
-    "title": "马斯克：十年内机器人会接管一切，未来货币不再是美元",
+    "title": "Inside Motional’s road to driverless robotaxis with Uber",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "马斯克：十年内机器人会接管一切，未来货币不再是美元",
-    "source": "wallstreetcn.com",
-    "source_url": "https://wallstreetcn.com/charts/41960313",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-07-the-robot-report-motional--uber-",
-    "date": "2026-12-07",
-    "title": "Motional 与 Uber 合作打造无人驾驶机器人出租车之路",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .（原题：Inside Motional’s road to driverless robotaxis with Uber）",
+    "summary": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .",
     "source": "The Robot Report",
     "source_url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
     "tags": [],
     "impact": "Mon, 07 Dec 2026 18:53:47 +0000"
   },
   {
-    "id": "2026-12-07-the-robot-report-amd--robotecai",
+    "id": "2026-12-07-the-robot-report-amd-acquires-robotics-simulation-developer-",
     "date": "2026-12-07",
-    "title": "AMD 收购机器人仿真开发商 Robotec.ai",
+    "title": "AMD acquires robotics simulation developer Robotec.ai",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. The post AMD acquires robotics simulation developer Robotec.ai appeared first on The Robot Report .（原题：AMD acquires robotics simulation developer Robotec.ai）",
+    "summary": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. The post AMD acquires robotics simulation developer Robotec.ai appeared first on The Robot Report .",
     "source": "The Robot Report",
     "source_url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
     "tags": [],
@@ -98,30 +114,16 @@
     "impact": ""
   },
   {
-    "id": "2026-12-07-mithomecom-ai--ios-176",
+    "id": "2026-12-07-mithomecom-ai--ios-206",
     "date": "2026-12-07",
-    "title": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS 176评",
+    "title": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS 206评",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS 176评",
+    "summary": "AI 智能体兴起下，消息称苹果高管克雷格反对重构 iOS 206评",
     "source": "m.ithome.com",
     "source_url": "https://m.ithome.com/html/1038084.htm",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-06-yicaicom-ai",
-    "date": "2026-12-06",
-    "title": "养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大｜商业秘密",
-    "source": "yicai.com",
-    "source_url": "https://www.yicai.com/news/103469616.html",
     "tags": [],
     "impact": ""
   }
