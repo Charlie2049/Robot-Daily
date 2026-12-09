@@ -1,58 +1,86 @@
 [
   {
-    "id": "2026-12-09-36krcom-",
+    "id": "2026-12-09-fengcom--ai--5999",
     "date": "2026-12-09",
-    "title": "智驾老兵转身向具身智能走去",
+    "title": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 5999",
     "category": [
-      "humanoid"
+      "general"
     ],
     "region": "Global",
-    "summary": "智驾老兵转身向具身智能走去",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4103596930946946",
+    "summary": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 5999",
+    "source": "feng.com",
+    "source_url": "https://www.feng.com/post/13962064",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-09-36krcom-",
+    "id": "2026-12-09-36krcom-demo",
     "date": "2026-12-09",
-    "title": "大周期向上，小周期出清：具身智能进入“分化元年”",
-    "category": [
-      "humanoid"
-    ],
-    "region": "Global",
-    "summary": "大周期向上，小周期出清：具身智能进入“分化元年”",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4103095952496512",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-09-36krcom-deepseek",
-    "date": "2026-12-09",
-    "title": "三个月三次出手，DeepSeek再投一家具身智能公司",
-    "category": [
-      "humanoid"
-    ],
-    "region": "Global",
-    "summary": "三个月三次出手，DeepSeek再投一家具身智能公司",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4103495124961030",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-09-gelonghuicom-a108",
-    "date": "2026-12-09",
-    "title": "A股收评：沪指涨1.08%！大飞机、人形机器人概念爆发，黄金股强势",
+    "title": "当具身智能告别Demo，工程能力如何走向家庭机器人",
     "category": [
       "humanoid",
       "robotics"
     ],
     "region": "Global",
-    "summary": "A股收评：沪指涨1.08%！大飞机、人形机器人概念爆发，黄金股强势",
-    "source": "gelonghui.com",
-    "source_url": "https://www.gelonghui.com/p/7692490",
+    "summary": "当具身智能告别Demo，工程能力如何走向家庭机器人",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4104394597811715",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-09-ifanrcom--ai-3130token--",
+    "date": "2026-12-09",
+    "title": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家 公司",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家 公司",
+    "source": "ifanr.com",
+    "source_url": "https://www.ifanr.com/1699870",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-09-36krcom-",
+    "date": "2026-12-09",
+    "title": "中国具身智能需要直面房间里的大象",
+    "category": [
+      "humanoid"
+    ],
+    "region": "Global",
+    "summary": "中国具身智能需要直面房间里的大象",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4104459746182657",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-09-ai-botcn-minicpm5-15b-a25b--",
+    "date": "2026-12-09",
+    "title": "MiniCPM5-15B-A2.5B – 面壁智能开源的原生端侧智能体基座",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "MiniCPM5-15B-A2.5B – 面壁智能开源的原生端侧智能体基座",
+    "source": "ai-bot.cn",
+    "source_url": "https://ai-bot.cn/minicpm5-15b-a2-5b/",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-09-36krcom-9",
+    "date": "2026-12-09",
+    "title": "9英寸+机械臂，苹果的桌面机器人来了",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "9英寸+机械臂，苹果的桌面机器人来了",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4104399384430087",
     "tags": [],
     "impact": ""
   },
