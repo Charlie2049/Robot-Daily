@@ -1,15 +1,15 @@
 [
   {
-    "id": "2026-12-09-fengcom--ai--5865",
+    "id": "2026-12-09-36krcom-",
     "date": "2026-12-09",
-    "title": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 5865",
+    "title": "智驾老兵转身向具身智能走去",
     "category": [
-      "general"
+      "humanoid"
     ],
     "region": "Global",
-    "summary": "招聘显示：苹果正在研发一款能主动协助用户的 AI 智能体 5865",
-    "source": "feng.com",
-    "source_url": "https://www.feng.com/post/13962064",
+    "summary": "智驾老兵转身向具身智能走去",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4103596930946946",
     "tags": [],
     "impact": ""
   },
@@ -71,18 +71,18 @@
     "impact": "Tue, 08 Dec 2026 18:44:41 +0000"
   },
   {
-    "id": "2026-12-08-the-verge-amazons-testing-delivery-robots-that-will-carry-pa",
+    "id": "2026-12-08-the-verge-apples-robot-homeview-may-launch-next-year",
     "date": "2026-12-08",
-    "title": "Amazon’s testing delivery robots that will carry packages to your door",
+    "title": "Apple’s robot HomeView may launch next year",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "Amazon already uses drones to deliver packages to customers' yards, but the company is now field testing a four-legged robot that brings packages from a vehicle parked on the curb to a home's front steps. The robots are designed to work alongside Amazon delivery drivers with the goal of giving them more time to focus […]",
+    "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]",
     "source": "The Verge",
-    "source_url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+    "source_url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
     "tags": [],
-    "impact": "2026-12-08T09:30:34-05:00"
+    "impact": "2026-12-08T16:25:51-05:00"
   },
   {
     "id": "2026-12-08-cnbc-technology-amazon-testing-four-legged-delivery-robots-i",
@@ -96,20 +96,6 @@
     "source": "CNBC Technology",
     "source_url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
     "tags": [],
-    "impact": "Tue, 08 Dec 2026 16:56:42 GMT"
-  },
-  {
-    "id": "2026-12-07-geekparknet--ai--ai",
-    "date": "2026-12-07",
-    "title": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
-    "category": [
-      "general"
-    ],
-    "region": "Global",
-    "summary": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
-    "source": "geekpark.net",
-    "source_url": "http://www.geekpark.net/news/374949",
-    "tags": [],
-    "impact": ""
+    "impact": "Tue, 08 Dec 2026 19:33:16 GMT"
   }
 ]
