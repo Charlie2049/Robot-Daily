@@ -1,13 +1,41 @@
 [
   {
-    "id": "2026-12-10-juejincn-workbuddy--ai--669",
+    "id": "2026-12-10-36krcom-36",
     "date": "2026-12-10",
-    "title": "WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台 669",
+    "title": "从硅谷少年到情感陪伴机器人创业者，他想让机器主动理解人｜36氪首发",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "从硅谷少年到情感陪伴机器人创业者，他想让机器主动理解人｜36氪首发",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4104795641234948",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-10-36krcom-",
+    "date": "2026-12-10",
+    "title": "中国机器人去国外扫雪了：独霸欧美雪带，年营收数亿元",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "中国机器人去国外扫雪了：独霸欧美雪带，年营收数亿元",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4105988846716677",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-10-juejincn-workbuddy--ai--703",
+    "date": "2026-12-10",
+    "title": "WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台 703",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台 669",
+    "summary": "WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台 703",
     "source": "juejin.cn",
     "source_url": "https://juejin.cn/post/7715492239975350307",
     "tags": [],
@@ -38,6 +66,20 @@
     "summary": "Cora – Canva 推出的新一代 AI 创意智能体",
     "source": "ai-bot.cn",
     "source_url": "https://ai-bot.cn/cora/",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-09-ifanrcom--siri-ai--",
+    "date": "2026-12-09",
+    "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话 产品",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话 产品",
+    "source": "ifanr.com",
+    "source_url": "https://www.ifanr.com/1699948",
     "tags": [],
     "impact": ""
   },
