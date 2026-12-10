@@ -1,59 +1,43 @@
 [
   {
-    "id": "2026-12-10-36krcom-etf",
+    "id": "2026-12-10-juejincn-workbuddy--ai--669",
     "date": "2026-12-10",
-    "title": "中东这只人形机器人ETF新品，优必选、小鹏均进前十",
-    "category": [
-      "humanoid",
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "中东这只人形机器人ETF新品，优必选、小鹏均进前十",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4104940058248961",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-10-juejincn-workbuddy--ai--645",
-    "date": "2026-12-10",
-    "title": "WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台 645",
+    "title": "WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台 669",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台 645",
+    "summary": "WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台 669",
     "source": "juejin.cn",
     "source_url": "https://juejin.cn/post/7715492239975350307",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-10-36krcom-2026",
+    "id": "2026-12-10-ai-botcn-minis---ai-",
     "date": "2026-12-10",
-    "title": "2026年具身智能盘点：量产之后，机器人落地成为新考题",
+    "title": "Minis – 谷歌推出的企业级 AI 同事智能体",
     "category": [
-      "humanoid",
-      "robotics"
+      "general"
     ],
     "region": "Global",
-    "summary": "2026年具身智能盘点：量产之后，机器人落地成为新考题",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4104845101291138",
+    "summary": "Minis – 谷歌推出的企业级 AI 同事智能体",
+    "source": "ai-bot.cn",
+    "source_url": "https://ai-bot.cn/minis/",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-09-ifanrcom--siri-ai--",
-    "date": "2026-12-09",
-    "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话 产品",
+    "id": "2026-12-10-ai-botcn-cora--canva--ai-",
+    "date": "2026-12-10",
+    "title": "Cora – Canva 推出的新一代 AI 创意智能体",
     "category": [
-      "robotics"
+      "general"
     ],
     "region": "Global",
-    "summary": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话 产品",
-    "source": "ifanr.com",
-    "source_url": "https://www.ifanr.com/1699948",
+    "summary": "Cora – Canva 推出的新一代 AI 创意智能体",
+    "source": "ai-bot.cn",
+    "source_url": "https://ai-bot.cn/cora/",
     "tags": [],
     "impact": ""
   },
