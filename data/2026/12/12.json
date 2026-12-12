@@ -1,15 +1,44 @@
 [
   {
-    "id": "2026-12-12-36krcom-",
+    "id": "2026-12-12-36krcom-deepmind",
     "date": "2026-12-12",
-    "title": "机器人玩命变得静悄悄",
+    "title": "谷歌DeepMind智能体集群论文刷屏！“今年最酷的论文之一”",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "谷歌DeepMind智能体集群论文刷屏！“今年最酷的论文之一”",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4108533498234369",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-12----",
+    "date": "2026-12-12",
+    "title": "甲亢哥飞踹机器人遭反杀",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "机器人玩命变得静悄悄",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4107249081964425",
+    "summary": "甲亢哥飞踹机器人遭反杀",
+    "source": "微博 ‧ 热搜榜",
+    "source_url": "https://s.weibo.com/weibo?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E9%A3%9E%E8%B8%B9%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%81%AD%E5%8F%8D%E6%9D%80",
+    "tags": [],
+    "impact": "31万"
+  },
+  {
+    "id": "2026-12-12-caifuhaoeastmoneycom--etf--60",
+    "date": "2026-12-12",
+    "title": "优必选入列中东首只人形机器人 ETF 前十，居中国核心资产权重之首 60",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "优必选入列中东首只人形机器人 ETF 前十，居中国核心资产权重之首 60",
+    "source": "caifuhao.eastmoney.com",
+    "source_url": "http://caifuhao.eastmoney.com/news/20261212130421169792160",
     "tags": [],
     "impact": ""
   },
