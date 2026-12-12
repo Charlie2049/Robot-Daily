@@ -1,0 +1,73 @@
+[
+  {
+    "id": "2026-12-12-36krcom-",
+    "date": "2026-12-12",
+    "title": "机器人玩命变得静悄悄",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "机器人玩命变得静悄悄",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4107249081964425",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-11-wallstreetcncom-aitoken1000",
+    "date": "2026-12-11",
+    "title": "马斯克：未来两至三年AI智能体Token消耗量将达人类1000倍",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "马斯克：未来两至三年AI智能体Token消耗量将达人类1000倍",
+    "source": "wallstreetcn.com",
+    "source_url": "https://wallstreetcn.com/articles/3787938",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-11-the-robot-report-why-cataract-surgery-is-an-eye-opening-chal",
+    "date": "2026-12-11",
+    "title": "Why cataract surgery is an eye-opening challenge for robots",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
+    "source": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+    "tags": [],
+    "impact": "Fri, 11 Dec 2026 18:52:13 +0000"
+  },
+  {
+    "id": "2026-12-11-bloomberg-technology-power-on-amazons-bet-on-humanoid-robots",
+    "date": "2026-12-11",
+    "title": "Power On: Amazon’s Bet on Humanoid Robots",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "On this episode of the Power On podcast, Amazon’s SVP of Devices Panos Panay joins Mark Gurman to discuss Amazon’s acquisition of Fauna Robotics and the future of humanoids in the home. (Source: Bloomberg)",
+    "source": "Bloomberg Technology",
+    "source_url": "https://www.bloomberg.com/news/videos/2026-12-11/power-on-amazon-s-bet-on-humanoid-robots",
+    "tags": [],
+    "impact": "Fri, 11 Dec 2026 20:34:42 GMT"
+  },
+  {
+    "id": "2026-12-11-the-verge-matic-is-making-a-robot-with-arms",
+    "date": "2026-12-11",
+    "title": "Matic is making a robot with arms",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size of a […]",
+    "source": "The Verge",
+    "source_url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+    "tags": [],
+    "impact": "2026-12-11T15:46:00-05:00"
+  }
+]
