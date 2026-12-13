@@ -1,15 +1,57 @@
 [
   {
-    "id": "2026-12-13-gelonghuicom-aitoken",
+    "id": "2026-12-13-juejincn--408",
     "date": "2026-12-13",
-    "title": "马斯克：未来两三年AI智能体Token消耗将是人类千倍",
+    "title": "生产性摩擦：当智能体写代码时仍要保持学习 408",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "马斯克：未来两三年AI智能体Token消耗将是人类千倍",
-    "source": "gelonghui.com",
-    "source_url": "https://www.gelonghui.com/p/7743910",
+    "summary": "生产性摩擦：当智能体写代码时仍要保持学习 408",
+    "source": "juejin.cn",
+    "source_url": "https://juejin.cn/post/7715746128234414114",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-13-financesinacomcn-aices-2027-lg-680",
+    "date": "2026-12-13",
+    "title": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相 680",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相 680",
+    "source": "finance.sina.com.cn",
+    "source_url": "https://finance.sina.com.cn/stock/t/2026-12-13/doc-inkcxwxq4794586.shtml",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-13-m21jingjicom--",
+    "date": "2026-12-13",
+    "title": "广东具身智能如何造“手”？进厂前先突破“三小三大”难题 粤港澳",
+    "category": [
+      "humanoid"
+    ],
+    "region": "Global",
+    "summary": "广东具身智能如何造“手”？进厂前先突破“三小三大”难题 粤港澳",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261213/herald/aafbebc50bb9719ac7ee7c02a9e0e236.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-13-36krcom-anthropic41",
+    "date": "2026-12-13",
+    "title": "Anthropic自研机器人计划曝光，年薪41万美元招安全员，护航闭源权重走向端侧",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "Anthropic自研机器人计划曝光，年薪41万美元招安全员，护航闭源权重走向端侧",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4107409597679363",
     "tags": [],
     "impact": ""
   },
