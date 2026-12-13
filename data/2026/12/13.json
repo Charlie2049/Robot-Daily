@@ -1,43 +1,29 @@
 [
   {
-    "id": "2026-12-13-juejincn--408",
+    "id": "2026-12-13-juejincn--410",
     "date": "2026-12-13",
-    "title": "生产性摩擦：当智能体写代码时仍要保持学习 408",
+    "title": "生产性摩擦：当智能体写代码时仍要保持学习 410",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "生产性摩擦：当智能体写代码时仍要保持学习 408",
+    "summary": "生产性摩擦：当智能体写代码时仍要保持学习 410",
     "source": "juejin.cn",
     "source_url": "https://juejin.cn/post/7715746128234414114",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-13-financesinacomcn-aices-2027-lg-680",
+    "id": "2026-12-13-financesinacomcn-aices-2027-lg-1835",
     "date": "2026-12-13",
-    "title": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相 680",
+    "title": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相 1,835",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相 680",
+    "summary": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相 1,835",
     "source": "finance.sina.com.cn",
     "source_url": "https://finance.sina.com.cn/stock/t/2026-12-13/doc-inkcxwxq4794586.shtml",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-13-m21jingjicom--",
-    "date": "2026-12-13",
-    "title": "广东具身智能如何造“手”？进厂前先突破“三小三大”难题 粤港澳",
-    "category": [
-      "humanoid"
-    ],
-    "region": "Global",
-    "summary": "广东具身智能如何造“手”？进厂前先突破“三小三大”难题 粤港澳",
-    "source": "m.21jingji.com",
-    "source_url": "https://m.21jingji.com/article/20261213/herald/aafbebc50bb9719ac7ee7c02a9e0e236.html",
     "tags": [],
     "impact": ""
   },
@@ -70,15 +56,15 @@
     "impact": ""
   },
   {
-    "id": "2026-12-12-cnbc-technology--fauna-",
+    "id": "2026-12-12-cnbc-technology-amazons-fauna-wants-to-build-robots-for-ever",
     "date": "2026-12-12",
-    "title": "亚马逊的 Fauna 希望打造“适合所有人的机器人”。其人形机器人还有很长的路要走",
+    "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
     "category": [
       "humanoid",
       "robotics"
     ],
     "region": "Global",
-    "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.（原题：Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go）",
+    "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
     "source": "CNBC Technology",
     "source_url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
     "tags": [],
