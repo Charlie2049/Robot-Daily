@@ -1,29 +1,86 @@
 [
   {
-    "id": "2026-12-14-36krcom-deepmind",
+    "id": "2026-12-14-m21jingjicom--22-",
     "date": "2026-12-14",
-    "title": "谷歌DeepMind智能体集群论文刷屏！“今年最酷的论文之一”",
+    "title": "豆包手机核心功能将下线 今晚22时起，两款机型停止系统级智能体服务 公司",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "谷歌DeepMind智能体集群论文刷屏！“今年最酷的论文之一”",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4108533498234369",
+    "summary": "豆包手机核心功能将下线 今晚22时起，两款机型停止系统级智能体服务 公司",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261214/herald/1ac96307592cbb8cb4a70084f2ae8919.html",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-14-blogcsdnnet-ai--2026121107438--mimo-v3---23",
+    "id": "2026-12-14-m21jingjicom-10-",
     "date": "2026-12-14",
-    "title": "AI前沿 | 2026年12月11日：只加0.74%参数真能追平多花38%的方案？循环语言模型的成本换深度账 + MiMo-V3 + 智能体长程任务 2.3万",
+    "title": "让机器人“会摸”的公司，半年融了10亿元 公司",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "让机器人“会摸”的公司，半年融了10亿元 公司",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261214/herald/987cecff04c856fc71485acacb226697.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-14----90",
+    "date": "2026-12-14",
+    "title": "国产人形机器人规模占全球90%",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "国产人形机器人规模占全球90%",
+    "source": "微博 ‧ 热搜榜",
+    "source_url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E4%BA%A7%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%A7%84%E6%A8%A1%E5%8D%A0%E5%85%A8%E7%90%8390%25",
+    "tags": [],
+    "impact": "32万"
+  },
+  {
+    "id": "2026-12-14-m21jingjicom-gpt-63-astra-",
+    "date": "2026-12-14",
+    "title": "GPT-6.3 Astra引爆机器人概念股，关注四大方向机会 投资",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "GPT-6.3 Astra引爆机器人概念股，关注四大方向机会 投资",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261214/herald/6aa43436d19d0307fac82d025f8a59a6.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-14-blogcsdnnet-ai--2026121107438--mimo-v3---22",
+    "date": "2026-12-14",
+    "title": "AI前沿 | 2026年12月11日：只加0.74%参数真能追平多花38%的方案？循环语言模型的成本换深度账 + MiMo-V3 + 智能体长程任务 2.2万",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "AI前沿 | 2026年12月11日：只加0.74%参数真能追平多花38%的方案？循环语言模型的成本换深度账 + MiMo-V3 + 智能体长程任务 2.3万",
+    "summary": "AI前沿 | 2026年12月11日：只加0.74%参数真能追平多花38%的方案？循环语言模型的成本换深度账 + MiMo-V3 + 智能体长程任务 2.2万",
     "source": "blog.csdn.net",
     "source_url": "https://blog.csdn.net/gedonshen/article/details/172230027",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-13-hyperai-pyrua-coder-10-towards-a-real-time-open-world-robot-",
+    "date": "2026-12-13",
+    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "source": "hyper.ai",
+    "source_url": "https://hyper.ai/en/papers/2612.17172",
     "tags": [],
     "impact": ""
   },
