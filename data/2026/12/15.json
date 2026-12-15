@@ -1,20 +1,20 @@
 [
   {
-    "id": "2026-12-15-36krcom-2026",
+    "id": "2026-12-15-tophubcfinance-",
     "date": "2026-12-15",
-    "title": "资本退烧、路线重估、商业造血，2026年具身智能开启自我校准",
+    "title": "赛力斯将发布首款消费级机器人，已在真实生产任务中持续工作",
     "category": [
-      "humanoid"
+      "robotics"
     ],
     "region": "Global",
-    "summary": "资本退烧、路线重估、商业造血，2026年具身智能开启自我校准",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4111922337924865",
+    "summary": "赛力斯将发布首款消费级机器人，已在真实生产任务中持续工作",
+    "source": "Tophub/c/finance",
+    "source_url": "https://m.21jingji.com/article/20261215/herald/c7ed3e1d331c3ad6f828b3ce8fe8a260.html",
     "tags": [],
-    "impact": ""
+    "impact": "公司"
   },
   {
-    "id": "2026-12-15-36krcom-0openaigemini",
+    "id": "2026-12-15-tophubctech-0openaigemini",
     "date": "2026-12-15",
     "title": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线",
     "category": [
@@ -22,64 +22,149 @@
     ],
     "region": "Global",
     "summary": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线",
-    "source": "36kr.com",
+    "source": "Tophub/c/tech",
     "source_url": "https://www.36kr.com/p/4112695271638529",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-15-geekparknet--ai--ai",
+    "id": "2026-12-15-tophubcai--e-bench",
     "date": "2026-12-15",
-    "title": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
+    "title": "腾讯混元推出智能体评测基准 E-Bench",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
-    "source": "geekpark.net",
-    "source_url": "http://www.geekpark.net/news/374949",
+    "summary": "腾讯混元推出智能体评测基准 E-Bench",
+    "source": "Tophub/c/ai",
+    "source_url": "https://mp.weixin.qq.com/s/5QIL92Vumz2E52Moo3wE9g",
     "tags": [],
-    "impact": ""
+    "impact": "腾讯混元"
   },
   {
-    "id": "2026-12-15-36krcom-ipo",
+    "id": "2026-12-15-tophubcai-ai",
     "date": "2026-12-15",
-    "title": "机器人正火，海康却要撤回IPO",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "机器人正火，海康却要撤回IPO",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4111936893273601",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-15-36krcom-",
-    "date": "2026-12-15",
-    "title": "价格砍到六折，海外大厂抢着买中国机器人，真相却没那么光鲜",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "价格砍到六折，海外大厂抢着买中国机器人，真相却没那么光鲜",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4111921773381383",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-15-geekparknet-spacex--openai--5-ai",
-    "date": "2026-12-15",
-    "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
+    "title": "数据分析助手AI智能体，让数据洞察走出技术孤岛",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
-    "source": "geekpark.net",
-    "source_url": "http://www.geekpark.net/news/375031",
+    "summary": "数据分析助手AI智能体，让数据洞察走出技术孤岛",
+    "source": "Tophub/c/ai",
+    "source_url": "https://blog.csdn.net/qq_42837896/article/details/172437146",
+    "tags": [],
+    "impact": "2.8万"
+  },
+  {
+    "id": "2026-12-15-httpstophubtodaynkqndgxell9-l4",
+    "date": "2026-12-15",
+    "title": "吉利千里浩瀚L4自动驾驶上路测试",
+    "category": [
+      "autonomous-driving"
+    ],
+    "region": "Global",
+    "summary": "吉利千里浩瀚L4自动驾驶上路测试",
+    "source": "https://tophub.today/n/KqndgxeLl9",
+    "source_url": "https://s.weibo.com/weibo?q=%E5%90%89%E5%88%A9%E5%8D%83%E9%87%8C%E6%B5%A9%E7%80%9AL4%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E4%B8%8A%E8%B7%AF%E6%B5%8B%E8%AF%95",
+    "tags": [],
+    "impact": "36. 吉利千里浩瀚L4自动驾驶上路测试 78万 "
+  },
+  {
+    "id": "2026-12-15-tophubctech-",
+    "date": "2026-12-15",
+    "title": "人形机器人的商业死穴：做得越像人，用户越不敢买",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "人形机器人的商业死穴：做得越像人，用户越不敢买",
+    "source": "Tophub/c/tech",
+    "source_url": "https://36kr.com/p/4113227299129093?f=rss",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-15-tophubcai-aivibe-coding-harness-sdd-",
+    "date": "2026-12-15",
+    "title": "【AI智能体】Vibe Coding 基于Harness SDD 项目实战操作详解",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "【AI智能体】Vibe Coding 基于Harness SDD 项目实战操作详解",
+    "source": "Tophub/c/ai",
+    "source_url": "https://blog.csdn.net/zhangcongyi420/article/details/171944249",
+    "tags": [],
+    "impact": "2.0万"
+  },
+  {
+    "id": "2026-12-15-tophubcai-ai-taught-robots-to-think-now-they-need-to-learn-t",
+    "date": "2026-12-15",
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "AI taught robots to think. Now they need to learn to move.",
+    "source": "Tophub/c/ai",
+    "source_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-14-tophubcai-lento-10-unlocking-real-time-generalist-robot-use-",
+    "date": "2026-12-14",
+    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "source": "Tophub/c/ai",
+    "source_url": "https://hyper.ai/en/papers/2612.18627",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-14-tophubcai-from-my-robot-to-yours-turning-local-experience-in",
+    "date": "2026-12-14",
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "source": "Tophub/c/ai",
+    "source_url": "https://hyper.ai/en/papers/2612.17072",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-14-tophubcai-benchmarking-and-improving-robot-policies-under-ti",
+    "date": "2026-12-14",
+    "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+    "source": "Tophub/c/ai",
+    "source_url": "https://hyper.ai/en/papers/2612.17541",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-14-tophubcai-action-conditioned-video-world-model-as-a-generali",
+    "date": "2026-12-14",
+    "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+    "source": "Tophub/c/ai",
+    "source_url": "https://hyper.ai/en/papers/2612.18985",
     "tags": [],
     "impact": ""
   }
