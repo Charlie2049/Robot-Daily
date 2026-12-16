@@ -1,16 +1,59 @@
 [
   {
-    "id": "2026-12-15-mit-technology-review-",
-    "date": "2026-12-15",
-    "title": "下载：教机器人移动和人工智能克隆经济",
+    "id": "2026-12-16-36krcom-",
+    "date": "2026-12-16",
+    "title": "梁文锋，来抢机器人的饭碗了",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are…（原题：The Download: Teaching robots to move and the AI clone economy）",
-    "source": "MIT Technology Review",
+    "summary": "梁文锋，来抢机器人的饭碗了",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4113369473681153",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-16-m21jingjicom--",
+    "date": "2026-12-16",
+    "title": "人形机器人概念持续走强 投资",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "人形机器人概念持续走强 投资",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261216/herald/939f821724017e6f43044725793f7101.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-16-36krcom-43--agent-anthropic-",
+    "date": "2026-12-16",
+    "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4113387495409155",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-15-technologyreviewcom-the-download-teaching-robots-to-move-and",
+    "date": "2026-12-15",
+    "title": "The Download: Teaching robots to move and the AI clone economy",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "The Download: Teaching robots to move and the AI clone economy",
+    "source": "technologyreview.com",
     "source_url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
     "tags": [],
-    "impact": "Tue, 15 Dec 2026 13:10:00 +0000"
+    "impact": ""
   }
 ]
