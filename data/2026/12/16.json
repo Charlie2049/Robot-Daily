@@ -2,43 +2,42 @@
   {
     "id": "2026-12-16-36krcom-",
     "date": "2026-12-16",
-    "title": "梁文锋，来抢机器人的饭碗了",
+    "title": "机器人的能力开始拆分出售",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "梁文锋，来抢机器人的饭碗了",
+    "summary": "机器人的能力开始拆分出售",
     "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4113369473681153",
+    "source_url": "https://www.36kr.com/p/4114174410639111",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-16-m21jingjicom--",
+    "id": "2026-12-16-aibasecom-aiseedance-26deepmindlyria4",
     "date": "2026-12-16",
-    "title": "人形机器人概念持续走强 投资",
-    "category": [
-      "humanoid",
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "人形机器人概念持续走强 投资",
-    "source": "m.21jingji.com",
-    "source_url": "https://m.21jingji.com/article/20261216/herald/939f821724017e6f43044725793f7101.html",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-16-36krcom-43--agent-anthropic-",
-    "date": "2026-12-16",
-    "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+    "title": "AI日报：Seedance 2.6发布；百度文心智能体平台将停止运营；DeepMind发布音乐模型Lyria4",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+    "summary": "AI日报：Seedance 2.6发布；百度文心智能体平台将停止运营；DeepMind发布音乐模型Lyria4",
+    "source": "aibase.com",
+    "source_url": "https://www.aibase.com/zh/daily/32938",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-16-36krcom-2026",
+    "date": "2026-12-16",
+    "title": "2026，具身智能失意者“联盟”",
+    "category": [
+      "humanoid"
+    ],
+    "region": "Global",
+    "summary": "2026，具身智能失意者“联盟”",
     "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4113387495409155",
+    "source_url": "https://www.36kr.com/p/4114339683309447",
     "tags": [],
     "impact": ""
   },
