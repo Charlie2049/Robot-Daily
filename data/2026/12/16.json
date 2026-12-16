@@ -1,129 +1,16 @@
 [
   {
-    "id": "2026-12-16-tophubcai-",
-    "date": "2026-12-16",
-    "title": "梁文锋，来抢机器人的饭碗了",
+    "id": "2026-12-15-mit-technology-review-",
+    "date": "2026-12-15",
+    "title": "下载：教机器人移动和人工智能克隆经济",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "梁文锋，来抢机器人的饭碗了",
-    "source": "Tophub/c/ai",
-    "source_url": "https://www.36kr.com/p/4113369473681153",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-16-tophubcai-ai--2026121107438--mimo-v3--",
-    "date": "2026-12-16",
-    "title": "AI前沿 | 2026年12月11日：只加0.74%参数真能追平多花38%的方案？循环语言模型的成本换深度账 + MiMo-V3 + 智能体长程任务",
-    "category": [
-      "general"
-    ],
-    "region": "Global",
-    "summary": "AI前沿 | 2026年12月11日：只加0.74%参数真能追平多花38%的方案？循环语言模型的成本换深度账 + MiMo-V3 + 智能体长程任务",
-    "source": "Tophub/c/ai",
-    "source_url": "https://blog.csdn.net/gedonshen/article/details/172230027",
-    "tags": [],
-    "impact": "2.0万"
-  },
-  {
-    "id": "2026-12-16-tophubcai-43--agent-anthropic-",
-    "date": "2026-12-16",
-    "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
-    "category": [
-      "general"
-    ],
-    "region": "Global",
-    "summary": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
-    "source": "Tophub/c/ai",
-    "source_url": "https://www.36kr.com/p/4113387495409155",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-15-tophubctech--aimotive--snapdragon-ride-",
-    "date": "2026-12-15",
-    "title": "高通完成收购自动驾驶技术公司 aiMotive 扩充 Snapdragon Ride 技术组合",
-    "category": [
-      "autonomous-driving"
-    ],
-    "region": "Global",
-    "summary": "高通完成收购自动驾驶技术公司 aiMotive 扩充 Snapdragon Ride 技术组合",
-    "source": "Tophub/c/tech",
-    "source_url": "https://readhub.cn/topic/8ystTja03o6",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-15-tophubctech--ai-",
-    "date": "2026-12-15",
-    "title": "法拉第未来剥离整车资产，转向具身智能与 AI 视舱业务",
-    "category": [
-      "humanoid"
-    ],
-    "region": "Global",
-    "summary": "法拉第未来剥离整车资产，转向具身智能与 AI 视舱业务",
-    "source": "Tophub/c/tech",
-    "source_url": "https://readhub.cn/topic/8ystX7JZzaB",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-15-tophubcfinance-",
-    "date": "2026-12-15",
-    "title": "对话行元智能杨世琦：当模型还不完美，如何让机器人进入真实场景",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "对话行元智能杨世琦：当模型还不完美，如何让机器人进入真实场景",
-    "source": "Tophub/c/finance",
-    "source_url": "https://m.21jingji.com/article/20261215/herald/35c06bf1bf1d19da2159014ba88cc2b8.html",
-    "tags": [],
-    "impact": "公司"
-  },
-  {
-    "id": "2026-12-15-tophubcai-the-download-teaching-robots-to-move-and-the-ai-cl",
-    "date": "2026-12-15",
-    "title": "The Download: Teaching robots to move and the AI clone economy",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "The Download: Teaching robots to move and the AI clone economy",
-    "source": "Tophub/c/ai",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are…（原题：The Download: Teaching robots to move and the AI clone economy）",
+    "source": "MIT Technology Review",
     "source_url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
     "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-15-bloomberg-technology-startup-investors-target-robotics-ai-ag",
-    "date": "2026-12-15",
-    "title": "Startup Investors Target Robotics, AI Agents for Next Breakout Hits",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "After Anthropic’s IPO, venture capital investors seek the next AI success stories",
-    "source": "Bloomberg Technology",
-    "source_url": "https://www.bloomberg.com/news/newsletters/2026-12-15/startup-investors-target-robotics-ai-agents-for-next-breakout-hits",
-    "tags": [],
-    "impact": "Tue, 15 Dec 2026 12:02:01 GMT"
-  },
-  {
-    "id": "2026-12-15-tophubcfinance-1800",
-    "date": "2026-12-15",
-    "title": "1800万参数挑战具身智能：机器人开始告别“数据工厂”？",
-    "category": [
-      "humanoid",
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "1800万参数挑战具身智能：机器人开始告别“数据工厂”？",
-    "source": "Tophub/c/finance",
-    "source_url": "http://caifuhao.eastmoney.com/news/20261215201639743761000",
-    "tags": [],
-    "impact": "526"
+    "impact": "Tue, 15 Dec 2026 13:10:00 +0000"
   }
 ]
