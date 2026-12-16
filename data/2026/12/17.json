@@ -1,20 +1,21 @@
 [
   {
-    "id": "2026-12-17-tophubcai-ai",
+    "id": "2026-12-17----",
     "date": "2026-12-17",
-    "title": "数据分析助手AI智能体，让数据洞察走出技术孤岛",
+    "title": "印度公布军用人形机器人",
     "category": [
-      "general"
+      "humanoid",
+      "robotics"
     ],
     "region": "Global",
-    "summary": "数据分析助手AI智能体，让数据洞察走出技术孤岛",
-    "source": "Tophub/c/ai",
-    "source_url": "https://blog.csdn.net/qq_42837896/article/details/172437146",
+    "summary": "印度公布军用人形机器人",
+    "source": "微博 ‧ 热搜榜",
+    "source_url": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%B8%83%E5%86%9B%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA",
     "tags": [],
-    "impact": "2.4万"
+    "impact": "2万"
   },
   {
-    "id": "2026-12-17-tophubcfinance-a129cpo",
+    "id": "2026-12-17-gelonghuicom-a129cpo",
     "date": "2026-12-17",
     "title": "A股收评：创业板指涨1.29%！CPO、机器人强势，大消费板块走弱",
     "category": [
@@ -22,24 +23,38 @@
     ],
     "region": "Global",
     "summary": "A股收评：创业板指涨1.29%！CPO、机器人强势，大消费板块走弱",
-    "source": "Tophub/c/finance",
+    "source": "gelonghui.com",
     "source_url": "https://www.gelonghui.com/p/7776001",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-16-tophubctech-meta--ai--whatsapp",
+    "id": "2026-12-16-cnbc-technology-uber-snaps-record-losing-streak-as-robotaxi-",
     "date": "2026-12-16",
-    "title": "英国反垄断机构下令：Meta 必须向对手 AI 智能体开放 WhatsApp",
+    "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
     "category": [
-      "general"
+      "robotics"
     ],
     "region": "Global",
-    "summary": "英国反垄断机构下令：Meta 必须向对手 AI 智能体开放 WhatsApp",
-    "source": "Tophub/c/tech",
-    "source_url": "https://readhub.cn/topic/8ytoZpnMoB0",
+    "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
+    "source": "CNBC Technology",
+    "source_url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
     "tags": [],
-    "impact": ""
+    "impact": "Wed, 16 Dec 2026 21:37:47 GMT"
+  },
+  {
+    "id": "2026-12-16-the-robot-report-the-best-of-times-the-worst-of-times-roboti",
+    "date": "2026-12-16",
+    "title": "The best of times, the worst of times: robotics investing in 2026",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "Robotics investment hits a record $60B in 2026 via mega-rounds, yet scarce exits and weak public markets challenge investors. The post The best of times, the worst of times: robotics investing in 2026 appeared first on The Robot Report .",
+    "source": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+    "tags": [],
+    "impact": "Wed, 16 Dec 2026 20:37:46 +0000"
   },
   {
     "id": "2026-12-16-ieee-spectrum-robotics-ping-pong-robot-is-a-breakthrough-for",
@@ -57,35 +72,36 @@
     "impact": "Wed, 16 Dec 2026 15:00:02 +0000"
   },
   {
-    "id": "2026-12-16-tophubcai-openphysics-bench-measuring-autonomous-ai-research",
+    "id": "2026-12-16-the-robot-report-inside-siemens-humanoid-robot-tests-with-pi",
     "date": "2026-12-16",
-    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "title": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
     "category": [
-      "autonomous-driving"
+      "humanoid",
+      "robotics"
     ],
     "region": "Global",
-    "summary": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-    "source": "Tophub/c/ai",
-    "source_url": "https://hyper.ai/en/papers/2612.18501",
+    "summary": "Right now, AGIBOT and PIA Automation are working to reduce potential sources of error for the robot and further improve process stability. The post Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT appeared first on The Robot Report .",
+    "source": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
     "tags": [],
-    "impact": ""
+    "impact": "Wed, 16 Dec 2026 16:00:13 +0000"
   },
   {
-    "id": "2026-12-16-the-verge-avrides-delivery-robots-are-taking-over-jersey-cit",
-    "date": "2026-12-16",
-    "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
+    "id": "2026-12-15-the-robot-report-from-trailer-to-pallet-pixmo-robots-pull-do",
+    "date": "2026-12-15",
+    "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "Austin, Texas-based autonomous vehicle startup Avride, which traces its roots to Russian tech giant Yandex, has expanded its delivery robot fleet to cover the entirety of Jersey City, New Jersey - the first citywide deployment of its kind in the US. For several years, delivery robots have been confined to isolated, geofenced neighborhood zones and […]",
-    "source": "The Verge",
-    "source_url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
+    "summary": "At Saddle Creek’s facility, identical mobile manipulators are handling both trailer unloading and palletization—delivering a flexible robotic labor pool. The post From trailer to pallet, Pixmo robots pull double duty at Saddle Creek appeared first on The Robot Report .",
+    "source": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
     "tags": [],
-    "impact": "2026-12-16T09:00:00-05:00"
+    "impact": "Tue, 15 Dec 2026 14:00:00 +0000"
   },
   {
-    "id": "2026-12-15-tophubcai-ai-taught-robots-to-think-now-they-need-to-learn-t",
+    "id": "2026-12-15-technologyreviewcom-ai-taught-robots-to-think-now-they-need-",
     "date": "2026-12-15",
     "title": "AI taught robots to think. Now they need to learn to move.",
     "category": [
@@ -93,9 +109,23 @@
     ],
     "region": "Global",
     "summary": "AI taught robots to think. Now they need to learn to move.",
-    "source": "Tophub/c/ai",
+    "source": "technologyreview.com",
     "source_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
     "tags": [],
     "impact": ""
+  },
+  {
+    "id": "2026-12-15-the-robot-report-abb-wants-ai-developers-to-put-its-robots-t",
+    "date": "2026-12-15",
+    "title": "ABB wants AI developers to put its robots to work",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "OmniCore RobotDriver lets developers use C++, Python, and ROS 2 to control ABB robots and collect motion data to train AI models. The post ABB wants AI developers to put its robots to work appeared first on The Robot Report .",
+    "source": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
+    "tags": [],
+    "impact": "Tue, 15 Dec 2026 17:51:13 +0000"
   }
 ]
