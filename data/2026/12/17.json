@@ -12,7 +12,35 @@
     "source": "微博 ‧ 热搜榜",
     "source_url": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%B8%83%E5%86%9B%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA",
     "tags": [],
-    "impact": "2万"
+    "impact": "10万"
+  },
+  {
+    "id": "2026-12-17-blogcsdnnet--ai-agent--27",
+    "date": "2026-12-17",
+    "title": "企业级 AI Agent 智能体系统：知识图谱增强 2.7万",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "企业级 AI Agent 智能体系统：知识图谱增强 2.7万",
+    "source": "blog.csdn.net",
+    "source_url": "https://blog.csdn.net/universsky2015/article/details/172509193",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-17-cnbc-technology-beyond-the-hype-the-race-to-bring-robots-int",
+    "date": "2026-12-17",
+    "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "Singapore’s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China’s robotics industry faces a shakeout.",
+    "source": "CNBC Technology",
+    "source_url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+    "tags": [],
+    "impact": "Thu, 17 Dec 2026 02:09:37 GMT"
   },
   {
     "id": "2026-12-17-gelonghuicom-a129cpo",
@@ -40,7 +68,7 @@
     "source": "CNBC Technology",
     "source_url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
     "tags": [],
-    "impact": "Wed, 16 Dec 2026 21:37:47 GMT"
+    "impact": "Wed, 16 Dec 2026 22:45:46 GMT"
   },
   {
     "id": "2026-12-16-the-robot-report-the-best-of-times-the-worst-of-times-roboti",
@@ -72,19 +100,18 @@
     "impact": "Wed, 16 Dec 2026 15:00:02 +0000"
   },
   {
-    "id": "2026-12-16-the-robot-report-inside-siemens-humanoid-robot-tests-with-pi",
+    "id": "2026-12-16-the-robot-report-agility-robotics-expects-183m-in-expenses-i",
     "date": "2026-12-16",
-    "title": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
+    "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
     "category": [
-      "humanoid",
       "robotics"
     ],
     "region": "Global",
-    "summary": "Right now, AGIBOT and PIA Automation are working to reduce potential sources of error for the robot and further improve process stability. The post Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT appeared first on The Robot Report .",
+    "summary": "Agility Robotics signed eight new customer facility deployments in 2026, five since its Investor Day in October. The post Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue appeared first on The Robot Report .",
     "source": "The Robot Report",
-    "source_url": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
+    "source_url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
     "tags": [],
-    "impact": "Wed, 16 Dec 2026 16:00:13 +0000"
+    "impact": "Wed, 16 Dec 2026 23:35:43 +0000"
   },
   {
     "id": "2026-12-15-the-robot-report-from-trailer-to-pallet-pixmo-robots-pull-do",
