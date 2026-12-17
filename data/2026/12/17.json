@@ -1,30 +1,59 @@
 [
   {
-    "id": "2026-12-17----",
+    "id": "2026-12-17-36krcom-2026",
     "date": "2026-12-17",
-    "title": "印度公布军用人形机器人",
+    "title": "鸣志电器：机器人（含人形机器人）业务对公司2026年度经营业绩不构成重大影响",
     "category": [
       "humanoid",
       "robotics"
     ],
     "region": "Global",
-    "summary": "印度公布军用人形机器人",
-    "source": "微博 ‧ 热搜榜",
-    "source_url": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%B8%83%E5%86%9B%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA",
+    "summary": "鸣志电器：机器人（含人形机器人）业务对公司2026年度经营业绩不构成重大影响",
+    "source": "36kr.com",
+    "source_url": "https://36kr.com/newsflashes/4116322488518660?f=rss",
     "tags": [],
-    "impact": "10万"
+    "impact": ""
   },
   {
-    "id": "2026-12-17-blogcsdnnet--ai-agent--27",
+    "id": "2026-12-17-36krcom-",
     "date": "2026-12-17",
-    "title": "企业级 AI Agent 智能体系统：知识图谱增强 2.7万",
+    "title": "梁文锋，来抢机器人的饭碗了",
     "category": [
-      "general"
+      "robotics"
     ],
     "region": "Global",
-    "summary": "企业级 AI Agent 智能体系统：知识图谱增强 2.7万",
-    "source": "blog.csdn.net",
-    "source_url": "https://blog.csdn.net/universsky2015/article/details/172509193",
+    "summary": "梁文锋，来抢机器人的饭碗了",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4113369473681153",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-17-ifanrcom-0",
+    "date": "2026-12-17",
+    "title": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」公司",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」公司",
+    "source": "ifanr.com",
+    "source_url": "https://www.ifanr.com/1702040",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-17-gelonghuicom-",
+    "date": "2026-12-17",
+    "title": "人形机器人，放量不远了",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "人形机器人，放量不远了",
+    "source": "gelonghui.com",
+    "source_url": "https://www.gelonghui.com/p/7787082",
     "tags": [],
     "impact": ""
   },
@@ -36,23 +65,37 @@
       "robotics"
     ],
     "region": "Global",
-    "summary": "Singapore’s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China’s robotics industry faces a shakeout.",
+    "summary": "Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.",
     "source": "CNBC Technology",
     "source_url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
     "tags": [],
-    "impact": "Thu, 17 Dec 2026 02:09:37 GMT"
+    "impact": "Thu, 17 Dec 2026 03:40:41 GMT"
   },
   {
-    "id": "2026-12-17-gelonghuicom-a129cpo",
+    "id": "2026-12-17-juejincn-anthropic--ai--460",
     "date": "2026-12-17",
-    "title": "A股收评：创业板指涨1.29%！CPO、机器人强势，大消费板块走弱",
+    "title": "Anthropic 的工程师如何把想法做成 AI 智能体 460",
     "category": [
-      "robotics"
+      "general"
     ],
     "region": "Global",
-    "summary": "A股收评：创业板指涨1.29%！CPO、机器人强势，大消费板块走弱",
-    "source": "gelonghui.com",
-    "source_url": "https://www.gelonghui.com/p/7776001",
+    "summary": "Anthropic 的工程师如何把想法做成 AI 智能体 460",
+    "source": "juejin.cn",
+    "source_url": "https://juejin.cn/post/7717897013388525577",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-17-36krcom-43--agent-anthropic-",
+    "date": "2026-12-17",
+    "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4113387495409155",
     "tags": [],
     "impact": ""
   },
@@ -128,18 +171,18 @@
     "impact": "Tue, 15 Dec 2026 14:00:00 +0000"
   },
   {
-    "id": "2026-12-15-technologyreviewcom-ai-taught-robots-to-think-now-they-need-",
+    "id": "2026-12-15-mit-technology-review-ai-taught-robots-to-think-now-they-nee",
     "date": "2026-12-15",
     "title": "AI taught robots to think. Now they need to learn to move.",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "AI taught robots to think. Now they need to learn to move.",
-    "source": "technologyreview.com",
+    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+    "source": "MIT Technology Review",
     "source_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
     "tags": [],
-    "impact": ""
+    "impact": "Tue, 15 Dec 2026 08:24:23 +0000"
   },
   {
     "id": "2026-12-15-the-robot-report-abb-wants-ai-developers-to-put-its-robots-t",
