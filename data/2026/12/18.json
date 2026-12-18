@@ -1,59 +1,74 @@
 [
   {
-    "id": "2026-12-18-36krcom-openai-skydive",
+    "id": "2026-12-18-36krcom-",
     "date": "2026-12-18",
+    "title": "机器人产业利好不断，业绩高增长概念股出炉",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "机器人产业利好不断，业绩高增长概念股出炉",
+    "source": "36kr.com",
+    "source_url": "https://36kr.com/newsflashes/4117018067159299?f=rss",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-18-36krcom-2026",
+    "date": "2026-12-18",
+    "title": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
+    "source": "36kr.com",
+    "source_url": "https://36kr.com/newsflashes/4117032877951238?f=rss",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-18-36krcom-81202721tiktok191",
+    "date": "2026-12-18",
+    "title": "8点1氪丨2027年2月1日起，机器人将有“身份证”；泡泡玛特星星人成羊年春晚吉祥物；TikTok回应欧盟委员会罚款19.1亿欧元",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "8点1氪丨2027年2月1日起，机器人将有“身份证”；泡泡玛特星星人成羊年春晚吉祥物；TikTok回应欧盟委员会罚款19.1亿欧元",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4116971585914889",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-17-qbitaicom-openai-skydive",
+    "date": "2026-12-17",
     "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
     "category": [
       "humanoid"
     ],
     "region": "Global",
     "summary": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4116051510461958",
+    "source": "qbitai.com",
+    "source_url": "https://www.qbitai.com/2026/12/517765.html",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-18-36krcom-2026460",
-    "date": "2026-12-18",
-    "title": "2026年最赚钱的机器人公司诞生，浮盈超460亿",
+    "id": "2026-12-17-cnbc-technology-jim-cramer-steer-clear-of-these-two-rideshar",
+    "date": "2026-12-17",
+    "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "2026年最赚钱的机器人公司诞生，浮盈超460亿",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4115805705143811",
+    "summary": "CNBC’s Jim Cramer said Uber and Lyft face a bumpy road ahead as growing competition from robotaxis threatens their future earnings power.",
+    "source": "CNBC Technology",
+    "source_url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
     "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-17-readhubcn--cyera--10--200-",
-    "date": "2026-12-17",
-    "title": "智能体安全公司 Cyera 完成 10 亿美元融资，估值达 200 亿美元",
-    "category": [
-      "funding"
-    ],
-    "region": "Global",
-    "summary": "智能体安全公司 Cyera 完成 10 亿美元融资，估值达 200 亿美元",
-    "source": "readhub.cn",
-    "source_url": "https://readhub.cn/topic/8yuYj2wX5zS",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-17-the-robot-report-how-to-win-your-first-customers-in-robotics",
-    "date": "2026-12-17",
-    "title": "How to win your first customers in robotics",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "Chef Robotics explains how startups can win their first customers, validate product-market fit, reduce risks, and avoid pilot purgatory. The post How to win your first customers in robotics appeared first on The Robot Report .",
-    "source": "The Robot Report",
-    "source_url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
-    "tags": [],
-    "impact": "Thu, 17 Dec 2026 15:55:53 +0000"
+    "impact": "Thu, 17 Dec 2026 23:38:41 GMT"
   },
   {
     "id": "2026-12-16-aibasecom-aiseedance-26deepmindlyria4",
