@@ -1,44 +1,59 @@
 [
   {
-    "id": "2026-12-18-36krcom-",
+    "id": "2026-12-18-juejincn--503",
     "date": "2026-12-18",
-    "title": "机器人产业利好不断，业绩高增长概念股出炉",
+    "title": "解除智能体框架的束缚 503",
     "category": [
-      "robotics"
+      "general"
     ],
     "region": "Global",
-    "summary": "机器人产业利好不断，业绩高增长概念股出炉",
-    "source": "36kr.com",
-    "source_url": "https://36kr.com/newsflashes/4117018067159299?f=rss",
+    "summary": "解除智能体框架的束缚 503",
+    "source": "juejin.cn",
+    "source_url": "https://juejin.cn/post/7719503864631115811",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-18-36krcom-2026",
+    "id": "2026-12-18-gelonghuicom-92028",
     "date": "2026-12-18",
-    "title": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
+    "title": "工信部等9部门：到2028年建成人形机器人产业标准体系",
     "category": [
       "humanoid",
       "robotics"
     ],
     "region": "Global",
-    "summary": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
-    "source": "36kr.com",
-    "source_url": "https://36kr.com/newsflashes/4117032877951238?f=rss",
+    "summary": "工信部等9部门：到2028年建成人形机器人产业标准体系",
+    "source": "gelonghui.com",
+    "source_url": "https://www.gelonghui.com/p/7791140",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-18-36krcom-81202721tiktok191",
+    "id": "2026-12-18----",
     "date": "2026-12-18",
-    "title": "8点1氪丨2027年2月1日起，机器人将有“身份证”；泡泡玛特星星人成羊年春晚吉祥物；TikTok回应欧盟委员会罚款19.1亿欧元",
+    "title": "人形机器人未来的样子",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "人形机器人未来的样子",
+    "source": "微博 ‧ 热搜榜",
+    "source_url": "https://s.weibo.com/weibo?q=%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%A0%B7%E5%AD%90",
+    "tags": [],
+    "impact": "32万"
+  },
+  {
+    "id": "2026-12-18-qbitaicom-metarsi",
+    "date": "2026-12-18",
+    "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "8点1氪丨2027年2月1日起，机器人将有“身份证”；泡泡玛特星星人成羊年春晚吉祥物；TikTok回应欧盟委员会罚款19.1亿欧元",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4116971585914889",
+    "summary": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+    "source": "qbitai.com",
+    "source_url": "https://www.qbitai.com/2026/12/517873.html",
     "tags": [],
     "impact": ""
   },
@@ -69,19 +84,5 @@
     "source_url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
     "tags": [],
     "impact": "Thu, 17 Dec 2026 23:38:41 GMT"
-  },
-  {
-    "id": "2026-12-16-aibasecom-aiseedance-26deepmindlyria4",
-    "date": "2026-12-16",
-    "title": "AI日报：Seedance 2.6发布；百度文心智能体平台将停止运营；DeepMind发布音乐模型Lyria4",
-    "category": [
-      "general"
-    ],
-    "region": "Global",
-    "summary": "AI日报：Seedance 2.6发布；百度文心智能体平台将停止运营；DeepMind发布音乐模型Lyria4",
-    "source": "aibase.com",
-    "source_url": "https://www.aibase.com/zh/daily/32938",
-    "tags": [],
-    "impact": ""
   }
 ]
