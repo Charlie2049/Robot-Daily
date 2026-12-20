@@ -1,71 +1,87 @@
 [
   {
-    "id": "2026-12-20-36krcom-76-ai",
+    "id": "2026-12-20-juejincn--558",
     "date": "2026-12-20",
-    "title": "近一周76只个股获机构调研 机器人概念股、千亿市值AI硬件龙头均获调研",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "近一周76只个股获机构调研 机器人概念股、千亿市值AI硬件龙头均获调研",
-    "source": "36kr.com",
-    "source_url": "https://36kr.com/newsflashes/4119851931963392?f=rss",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-20-36krcom-siri",
-    "date": "2026-12-20",
-    "title": "苹果招聘Siri智能体建模工程师",
+    "title": "解除智能体框架的束缚 558",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "苹果招聘Siri智能体建模工程师",
-    "source": "36kr.com",
-    "source_url": "https://36kr.com/newsflashes/4119832786571526?f=rss",
+    "summary": "解除智能体框架的束缚 558",
+    "source": "juejin.cn",
+    "source_url": "https://juejin.cn/post/7719503864631115811",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-20-36krcom-chatgptgrok",
+    "id": "2026-12-20-m21jingjicom-151-",
     "date": "2026-12-20",
-    "title": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
+    "title": "深圳街头151台人形机器人热舞，破吉尼斯世界纪录 粤港澳",
     "category": [
-      "general"
-    ],
-    "region": "Global",
-    "summary": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
-    "source": "36kr.com",
-    "source_url": "https://36kr.com/newsflashes/4119830466810118?f=rss",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-20-m21jingjicom-ai-",
-    "date": "2026-12-20",
-    "title": "多只AI硬件龙头，被机构盯上！机器人概念火了 证券",
-    "category": [
+      "humanoid",
       "robotics"
     ],
     "region": "Global",
-    "summary": "多只AI硬件龙头，被机构盯上！机器人概念火了 证券",
+    "summary": "深圳街头151台人形机器人热舞，破吉尼斯世界纪录 粤港澳",
     "source": "m.21jingji.com",
-    "source_url": "https://m.21jingji.com/article/20261220/herald/be947ff8a837a18a80b011e8f004304b.html",
+    "source_url": "https://m.21jingji.com/article/20261220/herald/bd0fcb05c8e39239db5745a92ec0032d.html",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-18-qbitaicom-metarsi",
-    "date": "2026-12-18",
-    "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+    "id": "2026-12-20-gelonghuicom-",
+    "date": "2026-12-20",
+    "title": "又一家机器人公司倒下了",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-    "source": "qbitai.com",
-    "source_url": "https://www.qbitai.com/2026/12/517873.html",
+    "summary": "又一家机器人公司倒下了",
+    "source": "gelonghui.com",
+    "source_url": "https://www.gelonghui.com/p/7798740",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-20-m21jingjicom-gpt-63--",
+    "date": "2026-12-20",
+    "title": "北京人形熊友军：对GPT-6.3并不焦虑 具身智能未入寒冬 公司",
+    "category": [
+      "humanoid"
+    ],
+    "region": "Global",
+    "summary": "北京人形熊友军：对GPT-6.3并不焦虑 具身智能未入寒冬 公司",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261220/herald/dce921659b8dbe3a968a118c1bb92c7e.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-20-readhubcn--thinker-rsi--",
+    "date": "2026-12-20",
+    "title": "优必选推出 Thinker-RSI 框架 提升人形机器人操控能力",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "优必选推出 Thinker-RSI 框架 提升人形机器人操控能力",
+    "source": "readhub.cn",
+    "source_url": "https://readhub.cn/topic/8z0u4Ho1Z0x",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-20-readhubcn-meta-ai--muse-",
+    "date": "2026-12-20",
+    "title": "Meta AI 智能体 Muse 新增兴趣连接器，助力精准广告投放",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "Meta AI 智能体 Muse 新增兴趣连接器，助力精准广告投放",
+    "source": "readhub.cn",
+    "source_url": "https://readhub.cn/topic/8z0wCk2xHH8",
     "tags": [],
     "impact": ""
   }
