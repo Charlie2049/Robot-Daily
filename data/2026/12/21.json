@@ -1,44 +1,43 @@
 [
   {
-    "id": "2026-12-21-juejincn--ui--13--641",
+    "id": "2026-12-21-readhubcn--siri--",
     "date": "2026-12-21",
-    "title": "静态 UI 已死：把这 13 个动效仓库交给你的智能体 641",
+    "title": "苹果招募 Siri 智能体建模人才 聚焦端侧运行效率",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "静态 UI 已死：把这 13 个动效仓库交给你的智能体 641",
-    "source": "juejin.cn",
-    "source_url": "https://juejin.cn/post/7719736821845704745",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-20-m21jingjicom-ipo-",
-    "date": "2026-12-20",
-    "title": "手术机器人“小巨人”，终止科创板IPO 公司",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "手术机器人“小巨人”，终止科创板IPO 公司",
-    "source": "m.21jingji.com",
-    "source_url": "https://m.21jingji.com/article/20261220/herald/0016a44839fd97c5af6eef420f1f48bd.html",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-20-readhubcn-",
-    "date": "2026-12-20",
-    "title": "北京人形中试验证平台实现「机器人造机器人」",
-    "category": [
-      "humanoid",
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "北京人形中试验证平台实现「机器人造机器人」",
+    "summary": "苹果招募 Siri 智能体建模人才 聚焦端侧运行效率",
     "source": "readhub.cn",
-    "source_url": "https://readhub.cn/topic/8z1BvF2EFuu",
+    "source_url": "https://readhub.cn/topic/8z1pELBzVxa",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-21-readhubcn--harness-",
+    "date": "2026-12-21",
+    "title": "多校联合银河通用研发 Harness² 机器人精细操作成绩超历史最佳",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "多校联合银河通用研发 Harness² 机器人精细操作成绩超历史最佳",
+    "source": "readhub.cn",
+    "source_url": "https://readhub.cn/topic/8z1vIjjiYWT",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-20-caifuhaoeastmoneycom--82",
+    "date": "2026-12-20",
+    "title": "万机易租与元祖梦世界达成战略合作：打造商场机器人落地样板 82",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "万机易租与元祖梦世界达成战略合作：打造商场机器人落地样板 82",
+    "source": "caifuhao.eastmoney.com",
+    "source_url": "http://caifuhao.eastmoney.com/news/20261221012927721931990",
     "tags": [],
     "impact": ""
   }
