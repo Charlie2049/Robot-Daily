@@ -1,57 +1,100 @@
 [
   {
-    "id": "2026-12-22-gelonghuicom-",
+    "id": "2026-12-22-juejincn--ui--13--788",
     "date": "2026-12-22",
-    "title": "机构还是量化主导？这样更能把握住机器人跨年行情",
-    "category": [
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "机构还是量化主导？这样更能把握住机器人跨年行情",
-    "source": "gelonghui.com",
-    "source_url": "https://www.gelonghui.com/p/7807928",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-22-gelonghuicom-openaiai",
-    "date": "2026-12-22",
-    "title": "OpenAI紧急叫停实验AI，智能体自主萌生目标",
+    "title": "静态 UI 已死：把这 13 个动效仓库交给你的智能体 788",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "OpenAI紧急叫停实验AI，智能体自主萌生目标",
-    "source": "gelonghui.com",
-    "source_url": "https://www.gelonghui.com/p/7798925",
+    "summary": "静态 UI 已死：把这 13 个动效仓库交给你的智能体 788",
+    "source": "juejin.cn",
+    "source_url": "https://juejin.cn/post/7719736821845704745",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-22-36krcom-aivameevo-aisuv-aiva-me7",
+    "id": "2026-12-22-ifanrcom--aigc",
     "date": "2026-12-22",
-    "title": "AIVA发布MEEVO AI原生架构，具身智能SUV AIVA ME7开启预订",
-    "category": [
-      "humanoid"
-    ],
-    "region": "Global",
-    "summary": "AIVA发布MEEVO AI原生架构，具身智能SUV AIVA ME7开启预订",
-    "source": "36kr.com",
-    "source_url": "https://36kr.com/newsflashes/4122033214361858?f=rss",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-21-geekparknet--10-",
-    "date": "2026-12-21",
-    "title": "大疆之外，高秉强、李泽湘 10 年前投的这家「相机公司」，押注了「影像机器人」的另一种可能",
+    "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活 AIGC",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "大疆之外，高秉强、李泽湘 10 年前投的这家「相机公司」，押注了「影像机器人」的另一种可能",
-    "source": "geekpark.net",
-    "source_url": "http://www.geekpark.net/news/375734",
+    "summary": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活 AIGC",
+    "source": "ifanr.com",
+    "source_url": "https://www.ifanr.com/1703310",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-22-m21jingjicom--",
+    "date": "2026-12-22",
+    "title": "人形机器人，多股直线涨停 投资",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "人形机器人，多股直线涨停 投资",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261222/herald/5d6b4a86566f2c0a459fba2c4a789d0e.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-22-36krcom-openai",
+    "date": "2026-12-22",
+    "title": "OpenAI智能体大失控，让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "OpenAI智能体大失控，让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4121456704475144",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-22-36krcom-openai--gpt-ada",
+    "date": "2026-12-22",
+    "title": "OpenAI 发布新模型 GPT-Ada：专攻具身智能、芯片设计，但充值了都用不上",
+    "category": [
+      "humanoid"
+    ],
+    "region": "Global",
+    "summary": "OpenAI 发布新模型 GPT-Ada：专攻具身智能、芯片设计，但充值了都用不上",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4122206271115272",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-21-qbitaicom-4bharness3040",
+    "date": "2026-12-21",
+    "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+    "source": "qbitai.com",
+    "source_url": "https://www.qbitai.com/2026/12/518289.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-21-aibasecom-aiapp-skillardotworkbuddy",
+    "date": "2026-12-21",
+    "title": "AI日报：美团推个人智能体App“小美”；百度搜索资源平台上线“百度收录 Skill”；腾讯设计Ardot登陆WorkBuddy",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "AI日报：美团推个人智能体App“小美”；百度搜索资源平台上线“百度收录 Skill”；腾讯设计Ardot登陆WorkBuddy",
+    "source": "aibase.com",
+    "source_url": "https://www.aibase.com/zh/daily/33019",
     "tags": [],
     "impact": ""
   }
