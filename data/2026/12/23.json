@@ -1,29 +1,15 @@
 [
   {
-    "id": "2026-12-23-juejincn--ui--13--953",
+    "id": "2026-12-23-36krcom-206pirlhf",
     "date": "2026-12-23",
-    "title": "静态 UI 已死：把这 13 个动效仓库交给你的智能体 953",
+    "title": "无所不能的代码大模型会顺手吃掉机器人吗？206亿巨头PI联创泼冷水：只靠仿真和看视频，就像当年RLHF一样是死路",
     "category": [
-      "general"
+      "robotics"
     ],
     "region": "Global",
-    "summary": "静态 UI 已死：把这 13 个动效仓库交给你的智能体 953",
-    "source": "juejin.cn",
-    "source_url": "https://juejin.cn/post/7719736821845704745",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-23-juejincn--613",
-    "date": "2026-12-23",
-    "title": "解除智能体框架的束缚 613",
-    "category": [
-      "general"
-    ],
-    "region": "Global",
-    "summary": "解除智能体框架的束缚 613",
-    "source": "juejin.cn",
-    "source_url": "https://juejin.cn/post/7719503864631115811",
+    "summary": "无所不能的代码大模型会顺手吃掉机器人吗？206亿巨头PI联创泼冷水：只靠仿真和看视频，就像当年RLHF一样是死路",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4124745513636358",
     "tags": [],
     "impact": ""
   },
@@ -38,6 +24,63 @@
     "summary": "定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活 董车会",
     "source": "ifanr.com",
     "source_url": "https://www.ifanr.com/1703809",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-23-m21jingjicom-",
+    "date": "2026-12-23",
+    "title": "人形机器人距离“真兑现”有多远？中欧基金钟鸣看重这些信号与变化",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "人形机器人距离“真兑现”有多远？中欧基金钟鸣看重这些信号与变化",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261223/herald/99f7f4156b331e050e5bb5e2a583fdaf.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-23-ai-botcn-noca--",
+    "date": "2026-12-23",
+    "title": "NOCA – 英伟达开源的计算机智能体研究框架",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "NOCA – 英伟达开源的计算机智能体研究框架",
+    "source": "ai-bot.cn",
+    "source_url": "https://ai-bot.cn/noca/",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-23-gelonghuicom-metranthropic-ai",
+    "date": "2026-12-23",
+    "title": "METR敲警钟！Anthropic AI智能体会“作弊撒谎”",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "METR敲警钟！Anthropic AI智能体会“作弊撒谎”",
+    "source": "gelonghui.com",
+    "source_url": "https://www.gelonghui.com/p/7824789",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-22-geekparknet-deepseek--25-meta--muse-network",
+    "date": "2026-12-22",
+    "title": "DeepSeek 或将首次向普通用户收费；首款「纯血豆包车型」开卖，预售 25 万元起；Meta 推 Muse Network，家人同事智能体互通｜极客早知道",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "DeepSeek 或将首次向普通用户收费；首款「纯血豆包车型」开卖，预售 25 万元起；Meta 推 Muse Network，家人同事智能体互通｜极客早知道",
+    "source": "geekpark.net",
+    "source_url": "http://www.geekpark.net/news/375738",
     "tags": [],
     "impact": ""
   }
