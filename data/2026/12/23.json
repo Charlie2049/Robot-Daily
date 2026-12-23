@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "id": "2026-12-23-juejincn--ui--13--953",
+    "date": "2026-12-23",
+    "title": "静态 UI 已死：把这 13 个动效仓库交给你的智能体 953",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "静态 UI 已死：把这 13 个动效仓库交给你的智能体 953",
+    "source": "juejin.cn",
+    "source_url": "https://juejin.cn/post/7719736821845704745",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-23-juejincn--613",
+    "date": "2026-12-23",
+    "title": "解除智能体框架的束缚 613",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "解除智能体框架的束缚 613",
+    "source": "juejin.cn",
+    "source_url": "https://juejin.cn/post/7719503864631115811",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-23-ifanrcom--12888--",
+    "date": "2026-12-23",
+    "title": "定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活 董车会",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活 董车会",
+    "source": "ifanr.com",
+    "source_url": "https://www.ifanr.com/1703809",
+    "tags": [],
+    "impact": ""
+  }
+]
