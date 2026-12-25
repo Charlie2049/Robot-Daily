@@ -1,29 +1,57 @@
 [
   {
-    "id": "2026-12-25-gelonghuicom-ai",
+    "id": "2026-12-25-m21jingjicom-aigpt",
     "date": "2026-12-25",
-    "title": "港股收评：三大指数齐涨，AI应用概念、机器人板块大涨",
+    "title": "物理AI开始冲刺！机器人企业扎堆借GPT探索“递归自我改进”公司",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "港股收评：三大指数齐涨，AI应用概念、机器人板块大涨",
-    "source": "gelonghui.com",
-    "source_url": "https://www.gelonghui.com/p/7840130",
+    "summary": "物理AI开始冲刺！机器人企业扎堆借GPT探索“递归自我改进”公司",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261225/herald/7d8728ef65796d76676d5efd3eccdbac.html",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-25-huxiucom--242",
+    "id": "2026-12-25-m21jingjicom-",
     "date": "2026-12-25",
-    "title": "是时候给具身智能祛魅了 24.2万",
+    "title": "机器人开始“下地干活”粤港澳",
     "category": [
-      "humanoid"
+      "robotics"
     ],
     "region": "Global",
-    "summary": "是时候给具身智能祛魅了 24.2万",
-    "source": "huxiu.com",
-    "source_url": "https://www.huxiu.com/article/4915332.html",
+    "summary": "机器人开始“下地干活”粤港澳",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261225/herald/ceafb98005123de7ab232443bd45f86d.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-25-m21jingjicom-all-in-",
+    "date": "2026-12-25",
+    "title": "小鹏机器人冲刺量产：副总裁All in，两名核心人才加盟 公司",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "小鹏机器人冲刺量产：副总裁All in，两名核心人才加盟 公司",
+    "source": "m.21jingji.com",
+    "source_url": "https://m.21jingji.com/article/20261225/herald/b7c50a0ddffbf66520c470d29417817b.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-25-36krcom-agentai",
+    "date": "2026-12-25",
+    "title": "大厂集体关停Agent：AI智能体开始淘汰赛",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "大厂集体关停Agent：AI智能体开始淘汰赛",
+    "source": "36kr.com",
+    "source_url": "https://www.36kr.com/p/4126520917091072",
     "tags": [],
     "impact": ""
   },
@@ -43,31 +71,16 @@
     "impact": ""
   },
   {
-    "id": "2026-12-25-gelonghuicom-a048",
+    "id": "2026-12-25-geekparknet-296-deepseek--ai-openai-anthropic--850-",
     "date": "2026-12-25",
-    "title": "A股收评：缩量上涨！创业板指涨0.48%，人形机器人板块掀涨停潮",
-    "category": [
-      "humanoid",
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "A股收评：缩量上涨！创业板指涨0.48%，人形机器人板块掀涨停潮",
-    "source": "gelonghui.com",
-    "source_url": "https://www.gelonghui.com/p/7842272",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-25-36krcom-300claudeanthropic",
-    "date": "2026-12-25",
-    "title": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应",
+    "title": "29.6 亿次，DeepSeek 霸榜中国 AI 工具市场；中国仙侠风，OpenAI 智能体「婚礼」现场照曝光；Anthropic 狂扫亚洲 850 吨书，扫描后全部销毁｜极客早知道",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4125738043707908",
+    "summary": "29.6 亿次，DeepSeek 霸榜中国 AI 工具市场；中国仙侠风，OpenAI 智能体「婚礼」现场照曝光；Anthropic 狂扫亚洲 850 吨书，扫描后全部销毁｜极客早知道",
+    "source": "geekpark.net",
+    "source_url": "http://www.geekpark.net/news/375912",
     "tags": [],
     "impact": ""
   }
