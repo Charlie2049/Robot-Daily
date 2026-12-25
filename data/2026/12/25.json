@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-25-gelonghuicom-ai",
+    "date": "2026-12-25",
+    "title": "港股收评：三大指数齐涨，AI应用概念、机器人板块大涨",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "港股收评：三大指数齐涨，AI应用概念、机器人板块大涨",
+    "source": "gelonghui.com",
+    "source_url": "https://www.gelonghui.com/p/7840130",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-25-huxiucom--242",
+    "date": "2026-12-25",
+    "title": "是时候给具身智能祛魅了 24.2万",
+    "category": [
+      "humanoid"
+    ],
+    "region": "Global",
+    "summary": "是时候给具身智能祛魅了 24.2万",
+    "source": "huxiu.com",
+    "source_url": "https://www.huxiu.com/article/4915332.html",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-25-ai-botcn-xr-harness--",
+    "date": "2026-12-25",
+    "title": "XR-Harness – 自变量机器人开源的具身智能通用框架",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "XR-Harness – 自变量机器人开源的具身智能通用框架",
+    "source": "ai-bot.cn",
+    "source_url": "https://ai-bot.cn/xr-harness/",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-25-gelonghuicom-a048",
+    "date": "2026-12-25",
+    "title": "A股收评：缩量上涨！创业板指涨0.48%，人形机器人板块掀涨停潮",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "A股收评：缩量上涨！创业板指涨0.48%，人形机器人板块掀涨停潮",
+    "source": "gelonghui.com",
+    "source_url": "https://www.gelonghui.com/p/7842272",
+    "tags": [],
+    "impact": ""
+  },
+  {
     "id": "2026-12-25-36krcom-300claudeanthropic",
     "date": "2026-12-25",
     "title": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应",
