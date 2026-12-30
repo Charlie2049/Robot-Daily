@@ -1,45 +1,57 @@
 [
   {
-    "id": "2026-12-30-36krcom-",
+    "id": "2026-12-30--25",
     "date": "2026-12-30",
-    "title": "前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪首发",
-    "category": [
-      "robotics",
-      "funding"
-    ],
-    "region": "Global",
-    "summary": "前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪首发",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4124254097051912",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-30-36krcom-2026",
-    "date": "2026-12-30",
-    "title": "从展位到工位：2026年国产人形机器人六大洞察",
-    "category": [
-      "humanoid",
-      "robotics"
-    ],
-    "region": "Global",
-    "summary": "从展位到工位：2026年国产人形机器人六大洞察",
-    "source": "36kr.com",
-    "source_url": "https://www.36kr.com/p/4133977808398082",
-    "tags": [],
-    "impact": ""
-  },
-  {
-    "id": "2026-12-30-financesinacomcn-2027--4467",
-    "date": "2026-12-30",
-    "title": "2027年“两新”政策来了 新能源车、家庭清洁机器人纳入国补 4,467",
+    "title": "小米机器人洗衣叠衣超25分钟",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "2027年“两新”政策来了 新能源车、家庭清洁机器人纳入国补 4,467",
+    "summary": "小米机器人洗衣叠衣超25分钟",
+    "source": "更多作品推荐",
+    "source_url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%B4%97%E8%A1%A3%E5%8F%A0%E8%A1%A3%E8%B6%8525%E5%88%86%E9%92%9F",
+    "tags": [],
+    "impact": "78.4万"
+  },
+  {
+    "id": "2026-12-30-juejincn--327",
+    "date": "2026-12-30",
+    "title": "别把“经验上限”写死进规则库：工业智能体知识分层、格式契约与渐进式索引实战 327",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "别把“经验上限”写死进规则库：工业智能体知识分层、格式契约与渐进式索引实战 327",
+    "source": "juejin.cn",
+    "source_url": "https://juejin.cn/post/7723417698964897834",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-30-financesinacomcn-2027--13035",
+    "date": "2026-12-30",
+    "title": "2027年“两新”政策来了 新能源车、家庭清洁机器人纳入国补 13,035",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "2027年“两新”政策来了 新能源车、家庭清洁机器人纳入国补 13,035",
     "source": "finance.sina.com.cn",
     "source_url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwcqq9476865.shtml",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-29-qbitaicom-openai-",
+    "date": "2026-12-29",
+    "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+    "source": "qbitai.com",
+    "source_url": "https://www.qbitai.com/2026/12/520043.html",
     "tags": [],
     "impact": ""
   },
