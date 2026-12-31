@@ -1,27 +1,42 @@
 [
   {
-    "id": "2026-12-31-juejincn--llm--agent389",
+    "id": "2026-12-31-juejincn--llm--agent420",
     "date": "2026-12-31",
-    "title": "从 LLM 到 Agent：智能体究竟是如何运行的？389",
+    "title": "从 LLM 到 Agent：智能体究竟是如何运行的？420",
     "category": [
       "general"
     ],
     "region": "Global",
-    "summary": "从 LLM 到 Agent：智能体究竟是如何运行的？389",
+    "summary": "从 LLM 到 Agent：智能体究竟是如何运行的？420",
     "source": "juejin.cn",
     "source_url": "https://juejin.cn/post/7722831957391179817",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2026-12-30-the-robot-report-why-demos-dont-ship-inside-anyware-robotics",
+    "id": "2026-12-31-caifuhaoeastmoneycom-t2027333",
+    "date": "2026-12-31",
+    "title": "人形机器人进入量产前夜！T链核心零部件确定性极高的供应商，未来将高攀不起（2027年价值百万的文章，唯有“懂”字最难求）333",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "人形机器人进入量产前夜！T链核心零部件确定性极高的供应商，未来将高攀不起（2027年价值百万的文章，唯有“懂”字最难求）333",
+    "source": "caifuhao.eastmoney.com",
+    "source_url": "http://caifuhao.eastmoney.com/news/20261231143800093778560",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2026-12-30-the-robot-report-anyware-robotics--ai-",
     "date": "2026-12-30",
-    "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+    "title": "为什么演示不发货：Anyware Robotics 的物理 AI 部署引擎内部",
     "category": [
       "robotics"
     ],
     "region": "Global",
-    "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor. The post Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI appeared first on The Robot Report .",
+    "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor. The post Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI appeared first on The Robot Report .（原题：Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI）",
     "source": "The Robot Report",
     "source_url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
     "tags": [],
