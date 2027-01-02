@@ -1,6 +1,76 @@
 [
   {
-    "id": "2027-01-02-36krcom-",
+    "id": "2027-01-02-tophubctech-",
+    "date": "2027-01-02",
+    "title": "马斯克与杨立昆探讨机器人控制，称大模型难满足实时需求",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "马斯克与杨立昆探讨机器人控制，称大模型难满足实时需求",
+    "source": "Tophub/c/tech",
+    "source_url": "https://readhub.cn/topic/8zMCeqb0Es8",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2027-01-02-tophubctech--lecun-",
+    "date": "2027-01-02",
+    "title": "马斯克与 LeCun 达成共识：具身智能不可硬塞大模型",
+    "category": [
+      "humanoid"
+    ],
+    "region": "Global",
+    "summary": "马斯克与 LeCun 达成共识：具身智能不可硬塞大模型",
+    "source": "Tophub/c/tech",
+    "source_url": "https://readhub.cn/topic/8zM3NIinlQ8",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2027-01-02-tophubcai-",
+    "date": "2027-01-02",
+    "title": "进厂打工之前，机器人偶像先出道了",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "进厂打工之前，机器人偶像先出道了",
+    "source": "Tophub/c/ai",
+    "source_url": "https://www.36kr.com/p/4135947033764356",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2027-01-02-tophubctech-185",
+    "date": "2027-01-02",
+    "title": "求购具身智能行业公司老股份额；求购月之暗面老股份额｜资情留言板第185期",
+    "category": [
+      "humanoid"
+    ],
+    "region": "Global",
+    "summary": "求购具身智能行业公司老股份额；求购月之暗面老股份额｜资情留言板第185期",
+    "source": "Tophub/c/tech",
+    "source_url": "https://36kr.com/p/3929011297746054?f=rss",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2027-01-02-tophubcfinance-",
+    "date": "2027-01-02",
+    "title": "机器人造机器人，你见过吗？",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "机器人造机器人，你见过吗？",
+    "source": "Tophub/c/finance",
+    "source_url": "https://m.21jingji.com/article/20270102/herald/1fbab23a44106d2dad64619a4b9f39e6.html",
+    "tags": [],
+    "impact": "宏观"
+  },
+  {
+    "id": "2027-01-02-tophubcai-",
     "date": "2027-01-02",
     "title": "机器人公司的股东，为什么越来越像它们的客户？",
     "category": [
@@ -8,27 +78,41 @@
     ],
     "region": "Global",
     "summary": "机器人公司的股东，为什么越来越像它们的客户？",
-    "source": "36kr.com",
+    "source": "Tophub/c/ai",
     "source_url": "https://www.36kr.com/p/4136883312796163",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2027-01-02-juejincn--380",
+    "id": "2027-01-02-tophubcfinance-",
     "date": "2027-01-02",
-    "title": "别把“经验上限”写死进规则库：工业智能体知识分层、格式契约与渐进式索引实战 380",
+    "title": "广东省布局人工智能与机器人产业",
     "category": [
-      "general"
+      "robotics"
     ],
     "region": "Global",
-    "summary": "别把“经验上限”写死进规则库：工业智能体知识分层、格式契约与渐进式索引实战 380",
-    "source": "juejin.cn",
-    "source_url": "https://juejin.cn/post/7723417698964897834",
+    "summary": "广东省布局人工智能与机器人产业",
+    "source": "Tophub/c/finance",
+    "source_url": "https://m.21jingji.com/article/20270102/herald/46b74d7b30240f8a72a5d0c4c83892bb.html",
+    "tags": [],
+    "impact": "粤港澳"
+  },
+  {
+    "id": "2027-01-02-tophubcai-",
+    "date": "2027-01-02",
+    "title": "又一机器人公司被卖了",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "又一机器人公司被卖了",
+    "source": "Tophub/c/ai",
+    "source_url": "https://www.36kr.com/p/4138412342388224",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2027-01-02-36krcom-",
+    "id": "2027-01-02-tophubcai-",
     "date": "2027-01-02",
     "title": "假肢公司，盯上了机器人的手",
     "category": [
@@ -36,13 +120,13 @@
     ],
     "region": "Global",
     "summary": "假肢公司，盯上了机器人的手",
-    "source": "36kr.com",
+    "source": "Tophub/c/ai",
     "source_url": "https://www.36kr.com/p/4136195816547843",
     "tags": [],
     "impact": ""
   },
   {
-    "id": "2027-01-02-36krcom-ai",
+    "id": "2027-01-02-tophubctech-ai",
     "date": "2027-01-02",
     "title": "产品观察丨做解压生意，AI按摩机器人已经在赚钱了",
     "category": [
@@ -50,10 +134,124 @@
     ],
     "region": "Global",
     "summary": "产品观察丨做解压生意，AI按摩机器人已经在赚钱了",
-    "source": "36kr.com",
+    "source": "Tophub/c/tech",
     "source_url": "https://www.36kr.com/p/4137839154292482",
     "tags": [],
     "impact": ""
+  },
+  {
+    "id": "2027-01-02-tophubcai-2027-",
+    "date": "2027-01-02",
+    "title": "【深度学习新浪潮】2027 科技展望：智能体开始「交付」，算力冲出大气层",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "【深度学习新浪潮】2027 科技展望：智能体开始「交付」，算力冲出大气层",
+    "source": "Tophub/c/ai",
+    "source_url": "https://blog.csdn.net/agito_cheung/article/details/173376273",
+    "tags": [],
+    "impact": "2.3万"
+  },
+  {
+    "id": "2027-01-02-tophubcai-",
+    "date": "2027-01-02",
+    "title": "【人工智能】自动驾驶属于哪种机器学习的方法？",
+    "category": [
+      "autonomous-driving"
+    ],
+    "region": "Global",
+    "summary": "【人工智能】自动驾驶属于哪种机器学习的方法？",
+    "source": "Tophub/c/ai",
+    "source_url": "https://blog.csdn.net/oicola/article/details/173006919",
+    "tags": [],
+    "impact": "1.9万"
+  },
+  {
+    "id": "2027-01-02-tophubcai-xiaomi-robotics-2--",
+    "date": "2027-01-02",
+    "title": "Xiaomi-Robotics-2 – 小米推出的新一代通用机器人基座模型",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "Xiaomi-Robotics-2 – 小米推出的新一代通用机器人基座模型",
+    "source": "Tophub/c/ai",
+    "source_url": "https://ai-bot.cn/xiaomi-robotics-2/",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2027-01-02-tophubcfinance-2027-",
+    "date": "2027-01-02",
+    "title": "2027 开盘前：马斯克的机器人撞上特朗普的油价",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "2027 开盘前：马斯克的机器人撞上特朗普的油价",
+    "source": "Tophub/c/finance",
+    "source_url": "http://caifuhao.eastmoney.com/news/20270102202828986192430",
+    "tags": [],
+    "impact": "205"
+  },
+  {
+    "id": "2027-01-02-tophubcai-2026",
+    "date": "2027-01-02",
+    "title": "2026年，大厂明星智能体产品“集体阵亡”，一个时代结束了",
+    "category": [
+      "general"
+    ],
+    "region": "Global",
+    "summary": "2026年，大厂明星智能体产品“集体阵亡”，一个时代结束了",
+    "source": "Tophub/c/ai",
+    "source_url": "https://www.36kr.com/p/4136016843056647",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2027-01-02-tophubcai-2026",
+    "date": "2027-01-02",
+    "title": "2026年，全球人形机器人商业化十大标志性事件",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "2026年，全球人形机器人商业化十大标志性事件",
+    "source": "Tophub/c/ai",
+    "source_url": "https://www.36kr.com/p/4136059289511685",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2027-01-01-tophubcfinance--chatgpt-",
+    "date": "2027-01-01",
+    "title": "机器人的 ChatGPT 时刻快来了",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "机器人的 ChatGPT 时刻快来了",
+    "source": "Tophub/c/finance",
+    "source_url": "http://xueqiu.com/1429017328/423117892",
+    "tags": [],
+    "impact": ""
+  },
+  {
+    "id": "2027-01-01-tophubcfinance-",
+    "date": "2027-01-01",
+    "title": "万机易租机器人科技乐园广富林店启幕：推动具身智能文旅标准化",
+    "category": [
+      "humanoid",
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "万机易租机器人科技乐园广富林店启幕：推动具身智能文旅标准化",
+    "source": "Tophub/c/finance",
+    "source_url": "http://caifuhao.eastmoney.com/news/20270102015441289624590",
+    "tags": [],
+    "impact": "178"
   },
   {
     "id": "2027-01-01-techcrunch-robotics-spac-",
@@ -68,5 +266,19 @@
     "source_url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
     "tags": [],
     "impact": "Fri, 01 Jan 2027 17:00:00 +0000"
+  },
+  {
+    "id": "2026-12-31-tophubcai-worv-0-native-robot-control-with-memory-and-reason",
+    "date": "2026-12-31",
+    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "category": [
+      "robotics"
+    ],
+    "region": "Global",
+    "summary": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "source": "Tophub/c/ai",
+    "source_url": "https://hyper.ai/en/papers/2612.47164",
+    "tags": [],
+    "impact": ""
   }
 ]
